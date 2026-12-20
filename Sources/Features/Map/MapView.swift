@@ -66,7 +66,7 @@ struct MapView: View {
                 app.showProfiles()
             } label: {
                 HStack(spacing: 8) {
-                    Text(app.profile?.avatar ?? "🦔").font(.system(size: 30))
+                    Text(app.profile?.avatar ?? "🐱").font(.system(size: 30))
                     Text(app.profile?.nickname ?? "")
                         .font(theme.ui(19, .heavy))
                         .foregroundStyle(theme.ink)

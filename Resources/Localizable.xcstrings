@@ -698,6 +698,23 @@
         }
       }
     },
+    "progress.hardest.tip": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "At home: look for these letters and words in books, signs and packaging. Two minutes at a time is enough."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Em casa: procurem estas letras e palavras em livros, placas e embalagens. Dois minutos de cada vez chegam."
+          }
+        }
+      }
+    },
     "progress.knows": {
       "extractionState": "manual",
       "localizations": {
@@ -796,6 +813,57 @@
           "stringUnit": {
             "state": "translated",
             "value": "Apagar todo o progresso de %@? Não é possível desfazer."
+          }
+        }
+      }
+    },
+    "progress.share": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Share the summary"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Partilhar o resumo"
+          }
+        }
+      }
+    },
+    "progress.share.hardest": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Still unsure about: %@"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ainda hesita em: %@"
+          }
+        }
+      }
+    },
+    "progress.share.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@'s progress in iLetrinhas"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Progresso de %@ na iLetrinhas"
           }
         }
       }

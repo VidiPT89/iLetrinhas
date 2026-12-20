@@ -126,6 +126,17 @@ private struct ProgressTab: View {
     @State private var confirmingReset = false
     @State private var confirmingDelete = false
 
+    /// A few plain lines a parent can send to a teacher. It holds the nickname and nothing else about the child.
+    private func summary(of profile: ChildProfile, book: MasteryBook, hardest: [String]) -> String {
+        var lines = [loc("progress.share.title", profile.nickname)]
+        for world in app.curriculum.worlds {
+            let share = Int((app.curriculum.progress(of: world, book: book) * 100).rounded())
+            lines.append("\(loc.isEnglish ? world.titleEN : world.title): \(share)%")
+        }
+        if !hardest.isEmpty { lines.append(loc("progress.share.hardest", hardest.joined(separator: ", "))) }
+        return lines.joined(separator: "\n")
+    }
+
     var body: some View {
         let _ = app.progressVersion
         let profiles = app.store.profiles()
@@ -189,8 +200,17 @@ private struct ProgressTab: View {
                                 .foregroundStyle(theme.inkSoft)
                         }
                     }
+                    ParentText(loc("progress.hardest.tip"), soft: true)
                 }
             }
+
+            ShareLink(item: summary(of: profile, book: book, hardest: hardest.map(builder.describe))) {
+                Label(loc("progress.share"), systemImage: "square.and.arrow.up")
+                    .font(theme.parent(.body, .semibold))
+                    .frame(maxWidth: .infinity, minHeight: 44)
+            }
+            .buttonStyle(.bordered)
+            .accessibilityIdentifier("shareProgress")
 
             usageCard(for: profile)
 

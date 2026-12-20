@@ -1,6 +1,6 @@
 import SwiftUI
 
-/// The short opening: the hedgehog arrives, the letters of the name fall into place,
+/// The short opening: the lynx arrives, the letters of the name fall into place,
 /// and the credits sit quietly at the bottom. A tap skips it.
 struct SplashView: View {
     @Environment(\.theme) private var theme

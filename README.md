@@ -1,8 +1,8 @@
 <p align="center"><img src="docs/icon.png" width="160" alt="iLetrinhas app icon"></p>
 
-# 🦔 iLetrinhas
+# 🐱 iLetrinhas
 
-> Letters, syllables, stories and sums, one small step a day. A friendly hedgehog teaches children aged 4 to 8 to read, write and count in European Portuguese, on iPhone and iPad.
+> Letters, syllables, stories and sums, one small step a day. A friendly Iberian lynx cub teaches children aged 4 to 8 to read, write and count in European Portuguese, on iPhone and iPad.
 
 [![Report Bug](https://img.shields.io/badge/Report-Bug-red)](https://github.com/VidiPT89/iLetrinhas/issues) [![Request Feature](https://img.shields.io/badge/Request-Feature-blue)](https://github.com/VidiPT89/iLetrinhas/issues)
 
@@ -24,7 +24,7 @@
 - ✅ Sessions of about twelve exercises that mix new material with spaced revision of what was already learned
 - ✅ Mistakes never punish: first a hint, then the answer, and the item comes back later so the child gets to succeed
 - ✅ Difficulty that adjusts by itself, and visual help (objects, then a number line) that fades as the child gets confident
-- ✅ A hedgehog mascot drawn and animated in code, that talks, cheers, thinks and waves
+- ✅ An Iberian lynx mascot drawn and animated in code, that talks, cheers, thinks and waves
 - ✅ A sticker album with 56 stickers: calm rewards, with no timers, lives, streaks or pressure
 - ✅ Up to four children on the same device, each with an avatar and a nickname, with no accounts
 - ✅ A parents' area behind a parental gate: progress in plain words, where the child still hesitates, time spent per day, and every setting
@@ -83,7 +83,7 @@ The voice needs a European Portuguese system voice. If the device has none, the 
 
 Pick an avatar, type a nickname and tap **Começar**. On the map, the big **Continuar** button always leads to the next step, or tap an island to choose a step yourself. Each session ends with stars, a new sticker and a goodbye from the hedgehog.
 
-During an exercise, tap the hedgehog to hear the instruction again and the lightbulb to ask for help. The first request gives a hint, the second shows the answer.
+During an exercise, tap the lynx to hear the instruction again and the lightbulb to ask for help. The first request gives a hint, the second shows the answer.
 
 The padlock opens the **parents' area** after a multiplication written out in words. There you will find the progress of each child, the settings (language, appearance, handwriting style, letter order, daily limit, accessibility) and the links to this page and to the privacy policy.
 

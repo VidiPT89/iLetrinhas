@@ -1,11 +1,11 @@
 import SwiftUI
 
-/// What the hedgehog is doing.
+/// What the lynx is doing.
 enum MascotMood: Equatable {
     case idle, talking, cheering, thinking, encouraging, waving, sleeping
 }
 
-/// The mascot: a hedgehog drawn and animated entirely in SwiftUI.
+/// The mascot: an Iberian lynx cub drawn and animated entirely in SwiftUI.
 /// It gives the instructions, celebrates and encourages. Tapping it repeats the instruction.
 struct MascotView: View {
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
@@ -15,16 +15,21 @@ struct MascotView: View {
     var body: some View {
         TimelineView(.animation(minimumInterval: 1 / 30, paused: reduceMotion)) { timeline in
             let time = reduceMotion ? 0 : timeline.date.timeIntervalSinceReferenceDate
-            HedgehogFigure(mood: mood, time: time)
+            LynxFigure(mood: mood, time: time)
                 .frame(width: size, height: size)
         }
         .accessibilityHidden(true)
     }
 }
 
-private struct HedgehogFigure: View {
+private struct LynxFigure: View {
     let mood: MascotMood
     let time: Double
+
+    private let fur = Color(hex: 0xD9A05B)
+    private let furDeep = Color(hex: 0xB67A3A)
+    private let cream = Color(hex: 0xFFF1DC)
+    private let dark = Color(hex: 0x4A2E1B)
 
     private var bounce: CGFloat {
         switch mood {
@@ -63,6 +68,11 @@ private struct HedgehogFigure: View {
         }
     }
 
+    /// The ears twitch when the lynx is happy or listening.
+    private var earTwitch: Double {
+        mood == .cheering ? sin(time * 14) * 5 : sin(time * 1.7) * 2
+    }
+
     var body: some View {
         GeometryReader { proxy in
             let s = min(proxy.size.width, proxy.size.height)
@@ -73,70 +83,42 @@ private struct HedgehogFigure: View {
                     .offset(y: s * 0.43)
 
                 Group {
-                    // Spines
-                    SpinesShape(spikes: 13, wobble: mood == .cheering ? sin(time * 14) * 0.02 : sin(time * 2) * 0.006)
-                        .fill(LinearGradient(colors: [Color(hex: 0xD99A1E), Color(hex: 0xF26B1D), Color(hex: 0x9A3F0C)],
-                                             startPoint: .top, endPoint: .bottom))
-                        .frame(width: s * 0.94, height: s * 0.86)
-                        .offset(y: -s * 0.04)
-                    SpinesShape(spikes: 9, wobble: 0)
-                        .fill(Color(hex: 0x8A3A0B).opacity(0.28))
-                        .frame(width: s * 0.66, height: s * 0.58)
-                        .offset(y: -s * 0.09)
+                    // Short tail with a dark tip
+                    ZStack(alignment: .top) {
+                        Capsule().fill(fur).frame(width: s * 0.13, height: s * 0.26)
+                        Capsule().fill(dark).frame(width: s * 0.13, height: s * 0.1)
+                    }
+                    .rotationEffect(.degrees(28 + sin(time * (mood == .cheering ? 9 : 2.2)) * 9), anchor: .bottom)
+                    .offset(x: s * 0.27, y: s * 0.22)
 
                     // Feet
-                    HStack(spacing: s * 0.2) {
-                        Ellipse().fill(Color(hex: 0xC98A5E)).frame(width: s * 0.17, height: s * 0.1)
-                        Ellipse().fill(Color(hex: 0xC98A5E)).frame(width: s * 0.17, height: s * 0.1)
+                    HStack(spacing: s * 0.16) {
+                        Ellipse().fill(cream).frame(width: s * 0.18, height: s * 0.1)
+                        Ellipse().fill(cream).frame(width: s * 0.18, height: s * 0.1)
                     }
-                    .offset(y: s * 0.37)
+                    .offset(y: s * 0.38)
 
-                    // Body and face
+                    // Body and chest
                     Ellipse()
-                        .fill(LinearGradient(colors: [Color(hex: 0xFFE9CF), Color(hex: 0xF5CFA4)], startPoint: .top, endPoint: .bottom))
-                        .frame(width: s * 0.66, height: s * 0.6)
-                        .offset(y: s * 0.1)
-                    Ellipse().fill(Color(hex: 0xFFF6EA))
-                        .frame(width: s * 0.4, height: s * 0.3)
-                        .offset(y: s * 0.22)
-
-                    // Ears
-                    HStack(spacing: s * 0.36) {
-                        Circle().fill(Color(hex: 0xE5B185)).frame(width: s * 0.13)
-                        Circle().fill(Color(hex: 0xE5B185)).frame(width: s * 0.13)
-                    }
-                    .offset(y: -s * 0.15)
+                        .fill(LinearGradient(colors: [fur, furDeep], startPoint: .top, endPoint: .bottom))
+                        .frame(width: s * 0.5, height: s * 0.44)
+                        .offset(y: s * 0.2)
+                    Ellipse().fill(cream)
+                        .frame(width: s * 0.28, height: s * 0.3)
+                        .offset(y: s * 0.24)
 
                     // Arms
                     arm(side: -1, s: s)
                     arm(side: 1, s: s)
 
-                    // Cheeks
-                    HStack(spacing: s * 0.3) {
-                        Circle().fill(Color(hex: 0xFF9C8A).opacity(0.55)).frame(width: s * 0.1)
-                        Circle().fill(Color(hex: 0xFF9C8A).opacity(0.55)).frame(width: s * 0.1)
-                    }
-                    .offset(y: s * 0.13)
-
-                    // Eyes
-                    HStack(spacing: s * 0.17) {
-                        eye(s: s)
-                        eye(s: s)
-                    }
-                    .offset(x: mood == .thinking ? s * 0.02 : 0, y: mood == .thinking ? -s * 0.005 : s * 0.03)
-
-                    // Nose and mouth
-                    Ellipse().fill(Color(hex: 0x3A2415)).frame(width: s * 0.085, height: s * 0.065).offset(y: s * 0.12)
-                    MouthShape(open: mouthOpen, smile: mood == .encouraging ? 0.5 : 1)
-                        .fill(Color(hex: 0x7A2E1A))
-                        .frame(width: s * 0.16, height: s * 0.1)
-                        .offset(y: s * 0.21)
+                    head(s: s)
+                        .offset(y: -s * 0.1)
 
                     if mood == .sleeping {
                         Text(verbatim: "z")
                             .font(.system(size: s * 0.16, weight: .heavy, design: .rounded))
                             .foregroundStyle(Color(hex: 0x7A4FD6).opacity(0.7))
-                            .offset(x: s * 0.34 + sin(time) * 3, y: -s * 0.3 - CGFloat(time.truncatingRemainder(dividingBy: 2)) * s * 0.05)
+                            .offset(x: s * 0.36 + sin(time) * 3, y: -s * 0.3 - CGFloat(time.truncatingRemainder(dividingBy: 2)) * s * 0.05)
                     }
                 }
                 .rotationEffect(.degrees(tilt), anchor: .bottom)
@@ -146,14 +128,81 @@ private struct HedgehogFigure: View {
         }
     }
 
+    private func head(s: CGFloat) -> some View {
+        ZStack {
+            // Ears with dark tufts
+            ear(side: -1, s: s)
+            ear(side: 1, s: s)
+
+            // Cheek ruffs
+            RuffShape().fill(cream).frame(width: s * 0.84, height: s * 0.42).offset(y: s * 0.1)
+
+            // Face
+            Ellipse()
+                .fill(LinearGradient(colors: [Color(hex: 0xE5B06B), fur], startPoint: .top, endPoint: .bottom))
+                .frame(width: s * 0.66, height: s * 0.56)
+            // Forehead spots
+            ForEach(0 ..< 5, id: \.self) { index in
+                Capsule().fill(dark.opacity(0.75))
+                    .frame(width: s * 0.022, height: s * 0.055)
+                    .offset(x: CGFloat(index - 2) * s * 0.07, y: -s * 0.2 + abs(CGFloat(index - 2)) * s * 0.018)
+            }
+            // Muzzle
+            Ellipse().fill(cream).frame(width: s * 0.36, height: s * 0.25).offset(y: s * 0.13)
+
+            // Cheeks
+            HStack(spacing: s * 0.36) {
+                Circle().fill(Color(hex: 0xFF9C8A).opacity(0.45)).frame(width: s * 0.09)
+                Circle().fill(Color(hex: 0xFF9C8A).opacity(0.45)).frame(width: s * 0.09)
+            }
+            .offset(y: s * 0.1)
+
+            // Whiskers
+            ForEach([-1.0, 1.0], id: \.self) { side in
+                ForEach(0 ..< 2, id: \.self) { row in
+                    Capsule().fill(.white.opacity(0.9))
+                        .frame(width: s * 0.16, height: s * 0.008)
+                        .rotationEffect(.degrees(side * Double(row == 0 ? -8 : 8)))
+                        .offset(x: side * s * 0.27, y: s * 0.12 + CGFloat(row) * s * 0.035)
+                }
+            }
+
+            // Eyes
+            HStack(spacing: s * 0.14) {
+                eye(s: s)
+                eye(s: s)
+            }
+            .offset(x: mood == .thinking ? s * 0.02 : 0, y: mood == .thinking ? -s * 0.035 : -s * 0.01)
+
+            // Nose and mouth
+            NoseShape().fill(Color(hex: 0xD9737A)).frame(width: s * 0.085, height: s * 0.06).offset(y: s * 0.09)
+            MouthShape(open: mouthOpen, smile: mood == .encouraging ? 0.5 : 1)
+                .fill(Color(hex: 0x7A2E1A))
+                .frame(width: s * 0.15, height: s * 0.09)
+                .offset(y: s * 0.175)
+        }
+    }
+
+    private func ear(side: CGFloat, s: CGFloat) -> some View {
+        ZStack {
+            EarShape().fill(dark).frame(width: s * 0.1, height: s * 0.16).offset(y: -s * 0.15)
+            EarShape().fill(furDeep).frame(width: s * 0.25, height: s * 0.3)
+            EarShape().fill(Color(hex: 0xF7C9B8)).frame(width: s * 0.14, height: s * 0.19).offset(y: s * 0.035)
+        }
+        .rotationEffect(.degrees(Double(side) * (20 + earTwitch)), anchor: .bottom)
+        .offset(x: side * s * 0.24, y: -s * 0.27)
+    }
+
     private func eye(s: CGFloat) -> some View {
         ZStack {
-            Capsule().fill(Color(hex: 0x2B1A10)).frame(width: s * 0.085, height: s * 0.105 * eyeOpen + s * 0.012)
+            Ellipse().fill(.white).frame(width: s * 0.15, height: s * 0.17 * eyeOpen + s * 0.012)
+            Ellipse().fill(Color(hex: 0xC78A1E)).frame(width: s * 0.12, height: s * 0.14 * eyeOpen + s * 0.012)
+            Capsule().fill(Color(hex: 0x2B1A10)).frame(width: s * 0.075, height: s * 0.105 * eyeOpen + s * 0.012)
             if eyeOpen > 0.6 {
-                Circle().fill(.white).frame(width: s * 0.03).offset(x: s * 0.015, y: -s * 0.022)
+                Circle().fill(.white).frame(width: s * 0.032).offset(x: s * 0.018, y: -s * 0.03)
             }
         }
-        .frame(width: s * 0.09, height: s * 0.12)
+        .frame(width: s * 0.15, height: s * 0.18)
     }
 
     private func arm(side: CGFloat, s: CGFloat) -> some View {
@@ -165,49 +214,50 @@ private struct HedgehogFigure: View {
         case .talking: raised = 25 + sin(time * 5 + Double(side) * 2) * 10
         default: raised = 18 + sin(time * 2 + Double(side)) * 4
         }
-        return Capsule()
-            .fill(Color(hex: 0xE5B185))
-            .frame(width: s * 0.1, height: s * 0.22)
-            .rotationEffect(.degrees(-Double(side) * raised), anchor: .top)
-            .offset(x: side * s * 0.27, y: s * 0.19)
+        return ZStack(alignment: .bottom) {
+            Capsule().fill(fur).frame(width: s * 0.11, height: s * 0.23)
+            Circle().fill(cream).frame(width: s * 0.11)
+        }
+        .rotationEffect(.degrees(-Double(side) * raised), anchor: .top)
+        .offset(x: side * s * 0.23, y: s * 0.2)
     }
 }
 
-/// A round back covered in soft spikes.
-private nonisolated struct SpinesShape: Shape {
-    var spikes: Int
-    var wobble: Double
-
-    var animatableData: Double {
-        get { wobble }
-        set { wobble = newValue }
-    }
-
+/// A pointed ear with rounded sides.
+private nonisolated struct EarShape: Shape {
     func path(in rect: CGRect) -> Path {
         var path = Path()
-        let center = CGPoint(x: rect.midX, y: rect.midY + rect.height * 0.08)
-        let radiusX = rect.width / 2, radiusY = rect.height / 2
-        let start = Double.pi * 0.97, end = Double.pi * 2.03
-        let count = spikes * 2
-        for index in 0 ... count {
-            let t = Double(index) / Double(count)
-            let angle = start + (end - start) * t
-            let isTip = index.isMultiple(of: 2) == false
-            let scale = isTip ? 1.0 + wobble * (index.isMultiple(of: 4) ? 1 : -1) : 0.8
-            let point = CGPoint(x: center.x + cos(angle) * radiusX * scale, y: center.y + sin(angle) * radiusY * scale)
-            if index == 0 {
-                path.move(to: point)
-            } else if isTip {
-                path.addLine(to: point)
-            } else {
-                let previousAngle = start + (end - start) * (t - 0.5 / Double(count))
-                let control = CGPoint(x: center.x + cos(previousAngle) * radiusX * 0.84,
-                                      y: center.y + sin(previousAngle) * radiusY * 0.84)
-                path.addQuadCurve(to: point, control: control)
-            }
+        path.move(to: CGPoint(x: rect.minX, y: rect.maxY))
+        path.addQuadCurve(to: CGPoint(x: rect.midX, y: rect.minY), control: CGPoint(x: rect.minX + rect.width * 0.12, y: rect.midY * 0.9))
+        path.addQuadCurve(to: CGPoint(x: rect.maxX, y: rect.maxY), control: CGPoint(x: rect.maxX - rect.width * 0.12, y: rect.midY * 0.9))
+        path.closeSubpath()
+        return path
+    }
+}
+
+/// The tufts of fur on each side of a lynx's face.
+private nonisolated struct RuffShape: Shape {
+    func path(in rect: CGRect) -> Path {
+        var path = Path()
+        let points: [(CGFloat, CGFloat)] = [(0.2, 0.05), (0, 0.3), (0.1, 0.42), (0.02, 0.72), (0.16, 0.74), (0.2, 1),
+                                            (0.8, 1), (0.84, 0.74), (0.98, 0.72), (0.9, 0.42), (1, 0.3), (0.8, 0.05)]
+        for (index, point) in points.enumerated() {
+            let target = CGPoint(x: rect.minX + rect.width * point.0, y: rect.minY + rect.height * point.1)
+            if index == 0 { path.move(to: target) } else { path.addLine(to: target) }
         }
-        path.addQuadCurve(to: CGPoint(x: center.x - radiusX * 0.8, y: center.y),
-                          control: CGPoint(x: center.x, y: center.y + radiusY * 0.9))
+        path.closeSubpath()
+        return path
+    }
+}
+
+/// A small heart-shaped nose.
+private nonisolated struct NoseShape: Shape {
+    func path(in rect: CGRect) -> Path {
+        var path = Path()
+        path.move(to: CGPoint(x: rect.minX, y: rect.minY + rect.height * 0.2))
+        path.addQuadCurve(to: CGPoint(x: rect.maxX, y: rect.minY + rect.height * 0.2), control: CGPoint(x: rect.midX, y: rect.minY - rect.height * 0.2))
+        path.addQuadCurve(to: CGPoint(x: rect.midX, y: rect.maxY), control: CGPoint(x: rect.maxX, y: rect.maxY * 0.9))
+        path.addQuadCurve(to: CGPoint(x: rect.minX, y: rect.minY + rect.height * 0.2), control: CGPoint(x: rect.minX, y: rect.maxY * 0.9))
         path.closeSubpath()
         return path
     }
