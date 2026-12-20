@@ -1,0 +1,2078 @@
+{
+  "vowels": [
+    "a",
+    "e",
+    "i",
+    "o",
+    "u"
+  ],
+  "diphthongs": [
+    "ai",
+    "ei",
+    "oi",
+    "ui",
+    "au",
+    "eu",
+    "ou",
+    "ão",
+    "ãe",
+    "õe"
+  ],
+  "consonantOrder": [
+    "p",
+    "t",
+    "l",
+    "d",
+    "m",
+    "v",
+    "c",
+    "n",
+    "r",
+    "b",
+    "g",
+    "j",
+    "f",
+    "s",
+    "z",
+    "h",
+    "x",
+    "q"
+  ],
+  "extraLetters": [
+    "k",
+    "w",
+    "y"
+  ],
+  "lettersPerUnit": 2,
+  "consonantsPerSyllableUnit": 3,
+  "syllableVowels": {
+    "c": [
+      "a",
+      "o",
+      "u"
+    ],
+    "g": [
+      "a",
+      "o",
+      "u"
+    ],
+    "q": [],
+    "h": [],
+    "x": [
+      "a",
+      "e",
+      "i",
+      "o",
+      "u"
+    ]
+  },
+  "cases": [
+    {
+      "id": "ch",
+      "label": "ch",
+      "spellings": [
+        "ch"
+      ],
+      "rivals": [
+        "x",
+        "lh",
+        "nh"
+      ]
+    },
+    {
+      "id": "nh",
+      "label": "nh",
+      "spellings": [
+        "nh"
+      ],
+      "rivals": [
+        "lh",
+        "ch",
+        "n"
+      ]
+    },
+    {
+      "id": "lh",
+      "label": "lh",
+      "spellings": [
+        "lh"
+      ],
+      "rivals": [
+        "nh",
+        "ch",
+        "l"
+      ]
+    },
+    {
+      "id": "rr",
+      "label": "rr",
+      "spellings": [
+        "rr"
+      ],
+      "rivals": [
+        "r",
+        "l"
+      ]
+    },
+    {
+      "id": "ss",
+      "label": "ss",
+      "spellings": [
+        "ss"
+      ],
+      "rivals": [
+        "s",
+        "z"
+      ]
+    },
+    {
+      "id": "cedilha",
+      "label": "ç",
+      "spellings": [
+        "ç"
+      ],
+      "rivals": [
+        "c",
+        "s",
+        "z"
+      ]
+    },
+    {
+      "id": "ce-ci",
+      "label": "ce ci",
+      "spellings": [
+        "ce",
+        "ci",
+        "cé",
+        "cí",
+        "cê"
+      ],
+      "rivals": [
+        "que",
+        "qui",
+        "ge",
+        "gi",
+        "gue",
+        "gui"
+      ]
+    },
+    {
+      "id": "ge-gi",
+      "label": "ge gi",
+      "spellings": [
+        "ge",
+        "gi",
+        "gé",
+        "gí",
+        "gê"
+      ],
+      "rivals": [
+        "gue",
+        "gui",
+        "que",
+        "qui",
+        "ce",
+        "ci"
+      ]
+    },
+    {
+      "id": "gue-gui",
+      "label": "gue gui",
+      "spellings": [
+        "gue",
+        "gui"
+      ],
+      "rivals": [
+        "ge",
+        "gi",
+        "que",
+        "qui"
+      ]
+    },
+    {
+      "id": "que-qui",
+      "label": "que qui",
+      "spellings": [
+        "que",
+        "qui"
+      ],
+      "rivals": [
+        "ce",
+        "ci",
+        "gue",
+        "gui"
+      ]
+    },
+    {
+      "id": "nasal-mn",
+      "label": "am an",
+      "spellings": [
+        "am",
+        "an",
+        "em",
+        "en",
+        "im",
+        "in",
+        "om",
+        "on",
+        "um",
+        "un"
+      ],
+      "rivals": []
+    },
+    {
+      "id": "r-brando",
+      "label": "r",
+      "spellings": [
+        "r"
+      ],
+      "rivals": [
+        "rr",
+        "l"
+      ]
+    },
+    {
+      "id": "s-z",
+      "label": "s",
+      "spellings": [
+        "s"
+      ],
+      "rivals": [
+        "ss",
+        "ç"
+      ]
+    },
+    {
+      "id": "x-ch",
+      "label": "x",
+      "spellings": [
+        "x"
+      ],
+      "rivals": [
+        "s",
+        "z",
+        "j"
+      ]
+    },
+    {
+      "id": "x-ks",
+      "label": "x",
+      "spellings": [
+        "x"
+      ],
+      "rivals": [
+        "s",
+        "z"
+      ]
+    },
+    {
+      "id": "x-z",
+      "label": "x",
+      "spellings": [
+        "x"
+      ],
+      "rivals": [
+        "s",
+        "ch"
+      ]
+    },
+    {
+      "id": "x-s",
+      "label": "x",
+      "spellings": [
+        "x"
+      ],
+      "rivals": [
+        "z",
+        "ch"
+      ]
+    },
+    {
+      "id": "til",
+      "label": "ã õ",
+      "spellings": [
+        "ão",
+        "ãe",
+        "õe",
+        "ã",
+        "õ"
+      ],
+      "rivals": [
+        "au",
+        "am",
+        "ao",
+        "an",
+        "oe"
+      ]
+    }
+  ],
+  "worlds": [
+    {
+      "id": "letters",
+      "title": "Letras e sons",
+      "titleEN": "Letters and sounds",
+      "emoji": "🔤",
+      "units": [
+        {
+          "id": "l-vogais",
+          "title": "As vogais",
+          "titleEN": "The vowels",
+          "emoji": "🅰️",
+          "source": {
+            "type": "letters",
+            "letters": [
+              "a",
+              "e",
+              "i",
+              "o",
+              "u"
+            ]
+          },
+          "kinds": [
+            "letter.listen",
+            "letter.find",
+            "letter.initialSound",
+            "letter.whichStarts",
+            "letter.matchCase",
+            "letter.pairs",
+            "letter.trace.lower",
+            "letter.trace.upper"
+          ]
+        },
+        {
+          "id": "l-cons",
+          "title": "As letras {x}",
+          "titleEN": "The letters {x}",
+          "emoji": "✏️",
+          "source": {
+            "type": "consonants",
+            "group": 1
+          },
+          "kinds": [
+            "letter.listen",
+            "letter.find",
+            "letter.initialSound",
+            "letter.whichStarts",
+            "letter.matchCase",
+            "letter.pairs",
+            "letter.trace.lower",
+            "letter.trace.upper"
+          ]
+        },
+        {
+          "id": "l-cons",
+          "title": "As letras {x}",
+          "titleEN": "The letters {x}",
+          "emoji": "✏️",
+          "source": {
+            "type": "consonants",
+            "group": 2
+          },
+          "kinds": [
+            "letter.listen",
+            "letter.find",
+            "letter.initialSound",
+            "letter.whichStarts",
+            "letter.matchCase",
+            "letter.pairs",
+            "letter.trace.lower",
+            "letter.trace.upper"
+          ]
+        },
+        {
+          "id": "l-ditongos-1",
+          "title": "Ditongos: ai, ei, oi, ui, au",
+          "titleEN": "Diphthongs: ai, ei, oi, ui, au",
+          "emoji": "🎵",
+          "source": {
+            "type": "diphthongs",
+            "items": [
+              "ai",
+              "ei",
+              "oi",
+              "ui",
+              "au"
+            ]
+          },
+          "kinds": [
+            "diph.listen",
+            "diph.find",
+            "diph.inWord"
+          ]
+        },
+        {
+          "id": "l-cons",
+          "title": "As letras {x}",
+          "titleEN": "The letters {x}",
+          "emoji": "✏️",
+          "source": {
+            "type": "consonants",
+            "group": 3
+          },
+          "kinds": [
+            "letter.listen",
+            "letter.find",
+            "letter.initialSound",
+            "letter.whichStarts",
+            "letter.matchCase",
+            "letter.pairs",
+            "letter.trace.lower",
+            "letter.trace.upper"
+          ]
+        },
+        {
+          "id": "l-cons",
+          "title": "As letras {x}",
+          "titleEN": "The letters {x}",
+          "emoji": "✏️",
+          "source": {
+            "type": "consonants",
+            "group": 4
+          },
+          "kinds": [
+            "letter.listen",
+            "letter.find",
+            "letter.initialSound",
+            "letter.whichStarts",
+            "letter.matchCase",
+            "letter.pairs",
+            "letter.trace.lower",
+            "letter.trace.upper"
+          ]
+        },
+        {
+          "id": "l-cons",
+          "title": "As letras {x}",
+          "titleEN": "The letters {x}",
+          "emoji": "✏️",
+          "source": {
+            "type": "consonants",
+            "group": 5
+          },
+          "kinds": [
+            "letter.listen",
+            "letter.find",
+            "letter.initialSound",
+            "letter.whichStarts",
+            "letter.matchCase",
+            "letter.pairs",
+            "letter.trace.lower",
+            "letter.trace.upper"
+          ]
+        },
+        {
+          "id": "l-ditongos-2",
+          "title": "Ditongos: eu, ou, ão, ãe, õe",
+          "titleEN": "Diphthongs: eu, ou, ão, ãe, õe",
+          "emoji": "🎶",
+          "source": {
+            "type": "diphthongs",
+            "items": [
+              "eu",
+              "ou",
+              "ão",
+              "ãe",
+              "õe"
+            ]
+          },
+          "kinds": [
+            "diph.listen",
+            "diph.find",
+            "diph.inWord"
+          ]
+        },
+        {
+          "id": "l-cons",
+          "title": "As letras {x}",
+          "titleEN": "The letters {x}",
+          "emoji": "✏️",
+          "source": {
+            "type": "consonants",
+            "group": 6
+          },
+          "kinds": [
+            "letter.listen",
+            "letter.find",
+            "letter.initialSound",
+            "letter.whichStarts",
+            "letter.matchCase",
+            "letter.pairs",
+            "letter.trace.lower",
+            "letter.trace.upper"
+          ]
+        },
+        {
+          "id": "l-cons",
+          "title": "As letras {x}",
+          "titleEN": "The letters {x}",
+          "emoji": "✏️",
+          "source": {
+            "type": "consonants",
+            "group": 7
+          },
+          "kinds": [
+            "letter.listen",
+            "letter.find",
+            "letter.initialSound",
+            "letter.whichStarts",
+            "letter.matchCase",
+            "letter.pairs",
+            "letter.trace.lower",
+            "letter.trace.upper"
+          ]
+        },
+        {
+          "id": "l-cons",
+          "title": "As letras {x}",
+          "titleEN": "The letters {x}",
+          "emoji": "✏️",
+          "source": {
+            "type": "consonants",
+            "group": 8
+          },
+          "kinds": [
+            "letter.listen",
+            "letter.find",
+            "letter.initialSound",
+            "letter.whichStarts",
+            "letter.matchCase",
+            "letter.pairs",
+            "letter.trace.lower",
+            "letter.trace.upper"
+          ]
+        },
+        {
+          "id": "l-cons",
+          "title": "As letras {x}",
+          "titleEN": "The letters {x}",
+          "emoji": "✏️",
+          "source": {
+            "type": "consonants",
+            "group": 9
+          },
+          "kinds": [
+            "letter.listen",
+            "letter.find",
+            "letter.initialSound",
+            "letter.whichStarts",
+            "letter.matchCase",
+            "letter.pairs",
+            "letter.trace.lower",
+            "letter.trace.upper"
+          ]
+        },
+        {
+          "id": "l-kwy",
+          "title": "As letras K, W e Y",
+          "titleEN": "The letters K, W and Y",
+          "emoji": "🥝",
+          "source": {
+            "type": "letters",
+            "letters": [
+              "k",
+              "w",
+              "y"
+            ]
+          },
+          "kinds": [
+            "letter.listen",
+            "letter.find",
+            "letter.matchCase",
+            "letter.pairs",
+            "letter.trace.lower",
+            "letter.trace.upper"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "words",
+      "title": "Sílabas e palavras",
+      "titleEN": "Syllables and words",
+      "emoji": "🧩",
+      "units": [
+        {
+          "id": "s-silabas",
+          "title": "Sílabas com {x}",
+          "titleEN": "Syllables with {x}",
+          "emoji": "🧩",
+          "source": {
+            "type": "syllables",
+            "group": 1
+          },
+          "kinds": [
+            "syl.blend",
+            "syl.find",
+            "syl.initial"
+          ]
+        },
+        {
+          "id": "s-silabas",
+          "title": "Sílabas com {x}",
+          "titleEN": "Syllables with {x}",
+          "emoji": "🧩",
+          "source": {
+            "type": "syllables",
+            "group": 2
+          },
+          "kinds": [
+            "syl.blend",
+            "syl.find",
+            "syl.initial"
+          ]
+        },
+        {
+          "id": "s-palavras-1-1",
+          "title": "Palavras 1",
+          "titleEN": "Words 1",
+          "emoji": "📖",
+          "source": {
+            "type": "words",
+            "level": 1,
+            "part": 1,
+            "parts": 4,
+            "limit": 12
+          },
+          "kinds": [
+            "word.clap",
+            "word.countSyllables",
+            "word.build.syllables",
+            "word.missingSyllable",
+            "word.readMatch",
+            "word.pictureMatch",
+            "word.dictation.syllables",
+            "word.dictation.letters"
+          ]
+        },
+        {
+          "id": "s-silabas",
+          "title": "Sílabas com {x}",
+          "titleEN": "Syllables with {x}",
+          "emoji": "🧩",
+          "source": {
+            "type": "syllables",
+            "group": 3
+          },
+          "kinds": [
+            "syl.blend",
+            "syl.find",
+            "syl.initial"
+          ]
+        },
+        {
+          "id": "s-silabas",
+          "title": "Sílabas com {x}",
+          "titleEN": "Syllables with {x}",
+          "emoji": "🧩",
+          "source": {
+            "type": "syllables",
+            "group": 4
+          },
+          "kinds": [
+            "syl.blend",
+            "syl.find",
+            "syl.initial"
+          ]
+        },
+        {
+          "id": "s-palavras-1-2",
+          "title": "Palavras 2",
+          "titleEN": "Words 2",
+          "emoji": "📖",
+          "source": {
+            "type": "words",
+            "level": 1,
+            "part": 2,
+            "parts": 4,
+            "limit": 12
+          },
+          "kinds": [
+            "word.clap",
+            "word.countSyllables",
+            "word.build.syllables",
+            "word.missingSyllable",
+            "word.readMatch",
+            "word.pictureMatch",
+            "word.dictation.syllables",
+            "word.dictation.letters"
+          ]
+        },
+        {
+          "id": "s-silabas",
+          "title": "Sílabas com {x}",
+          "titleEN": "Syllables with {x}",
+          "emoji": "🧩",
+          "source": {
+            "type": "syllables",
+            "group": 5
+          },
+          "kinds": [
+            "syl.blend",
+            "syl.find",
+            "syl.initial"
+          ]
+        },
+        {
+          "id": "s-silabas",
+          "title": "Sílabas com {x}",
+          "titleEN": "Syllables with {x}",
+          "emoji": "🧩",
+          "source": {
+            "type": "syllables",
+            "group": 6
+          },
+          "kinds": [
+            "syl.blend",
+            "syl.find",
+            "syl.initial"
+          ]
+        },
+        {
+          "id": "s-palavras-1-3",
+          "title": "Palavras 3",
+          "titleEN": "Words 3",
+          "emoji": "📖",
+          "source": {
+            "type": "words",
+            "level": 1,
+            "part": 3,
+            "parts": 4,
+            "limit": 12
+          },
+          "kinds": [
+            "word.clap",
+            "word.countSyllables",
+            "word.build.syllables",
+            "word.missingSyllable",
+            "word.readMatch",
+            "word.pictureMatch",
+            "word.dictation.syllables",
+            "word.dictation.letters"
+          ]
+        },
+        {
+          "id": "s-palavras-1-4",
+          "title": "Palavras 4",
+          "titleEN": "Words 4",
+          "emoji": "📖",
+          "source": {
+            "type": "words",
+            "level": 1,
+            "part": 4,
+            "parts": 4,
+            "limit": 12
+          },
+          "kinds": [
+            "word.clap",
+            "word.countSyllables",
+            "word.build.syllables",
+            "word.missingSyllable",
+            "word.readMatch",
+            "word.pictureMatch",
+            "word.dictation.syllables",
+            "word.dictation.letters"
+          ]
+        },
+        {
+          "id": "s-palavras-2-1",
+          "title": "Palavras 5",
+          "titleEN": "Words 5",
+          "emoji": "📖",
+          "source": {
+            "type": "words",
+            "level": 2,
+            "part": 1,
+            "parts": 6,
+            "limit": 12
+          },
+          "kinds": [
+            "word.clap",
+            "word.countSyllables",
+            "word.build.syllables",
+            "word.missingSyllable",
+            "word.readMatch",
+            "word.pictureMatch",
+            "word.dictation.syllables",
+            "word.dictation.letters"
+          ]
+        },
+        {
+          "id": "s-caso-ch",
+          "title": "Palavras com {x}",
+          "titleEN": "Words with {x}",
+          "emoji": "🔑",
+          "source": {
+            "type": "case",
+            "caseID": "ch",
+            "limit": 10
+          },
+          "kinds": [
+            "case.find",
+            "case.complete",
+            "word.readMatch",
+            "word.pictureMatch",
+            "word.build.syllables",
+            "word.dictation.syllables",
+            "word.dictation.letters"
+          ]
+        },
+        {
+          "id": "s-caso-nh",
+          "title": "Palavras com {x}",
+          "titleEN": "Words with {x}",
+          "emoji": "🪺",
+          "source": {
+            "type": "case",
+            "caseID": "nh",
+            "limit": 10
+          },
+          "kinds": [
+            "case.find",
+            "case.complete",
+            "word.readMatch",
+            "word.pictureMatch",
+            "word.build.syllables",
+            "word.dictation.syllables",
+            "word.dictation.letters"
+          ]
+        },
+        {
+          "id": "s-caso-lh",
+          "title": "Palavras com {x}",
+          "titleEN": "Words with {x}",
+          "emoji": "👁️",
+          "source": {
+            "type": "case",
+            "caseID": "lh",
+            "limit": 10
+          },
+          "kinds": [
+            "case.find",
+            "case.complete",
+            "word.readMatch",
+            "word.pictureMatch",
+            "word.build.syllables",
+            "word.dictation.syllables",
+            "word.dictation.letters"
+          ]
+        },
+        {
+          "id": "s-palavras-2-2",
+          "title": "Palavras 6",
+          "titleEN": "Words 6",
+          "emoji": "📖",
+          "source": {
+            "type": "words",
+            "level": 2,
+            "part": 2,
+            "parts": 6,
+            "limit": 12
+          },
+          "kinds": [
+            "word.clap",
+            "word.countSyllables",
+            "word.build.syllables",
+            "word.missingSyllable",
+            "word.readMatch",
+            "word.pictureMatch",
+            "word.dictation.syllables",
+            "word.dictation.letters"
+          ]
+        },
+        {
+          "id": "s-caso-rr",
+          "title": "Palavras com {x}",
+          "titleEN": "Words with {x}",
+          "emoji": "🚗",
+          "source": {
+            "type": "case",
+            "caseID": "rr",
+            "limit": 10
+          },
+          "kinds": [
+            "case.find",
+            "case.complete",
+            "word.readMatch",
+            "word.pictureMatch",
+            "word.build.syllables",
+            "word.dictation.syllables",
+            "word.dictation.letters"
+          ]
+        },
+        {
+          "id": "s-caso-ss",
+          "title": "Palavras com {x}",
+          "titleEN": "Words with {x}",
+          "emoji": "🐦",
+          "source": {
+            "type": "case",
+            "caseID": "ss",
+            "limit": 10
+          },
+          "kinds": [
+            "case.find",
+            "case.complete",
+            "word.readMatch",
+            "word.pictureMatch",
+            "word.build.syllables",
+            "word.dictation.syllables",
+            "word.dictation.letters"
+          ]
+        },
+        {
+          "id": "s-caso-cedilha",
+          "title": "Palavras com {x}",
+          "titleEN": "Words with {x}",
+          "emoji": "🍎",
+          "source": {
+            "type": "case",
+            "caseID": "cedilha",
+            "limit": 10
+          },
+          "kinds": [
+            "case.find",
+            "case.complete",
+            "word.readMatch",
+            "word.pictureMatch",
+            "word.build.syllables",
+            "word.dictation.syllables",
+            "word.dictation.letters"
+          ]
+        },
+        {
+          "id": "s-palavras-2-3",
+          "title": "Palavras 7",
+          "titleEN": "Words 7",
+          "emoji": "📖",
+          "source": {
+            "type": "words",
+            "level": 2,
+            "part": 3,
+            "parts": 6,
+            "limit": 12
+          },
+          "kinds": [
+            "word.clap",
+            "word.countSyllables",
+            "word.build.syllables",
+            "word.missingSyllable",
+            "word.readMatch",
+            "word.pictureMatch",
+            "word.dictation.syllables",
+            "word.dictation.letters"
+          ]
+        },
+        {
+          "id": "s-caso-ce-ci",
+          "title": "Palavras com {x}",
+          "titleEN": "Words with {x}",
+          "emoji": "🧅",
+          "source": {
+            "type": "case",
+            "caseID": "ce-ci",
+            "limit": 10
+          },
+          "kinds": [
+            "case.find",
+            "case.complete",
+            "word.readMatch",
+            "word.pictureMatch",
+            "word.build.syllables",
+            "word.dictation.syllables",
+            "word.dictation.letters"
+          ]
+        },
+        {
+          "id": "s-caso-ge-gi",
+          "title": "Palavras com {x}",
+          "titleEN": "Words with {x}",
+          "emoji": "🦒",
+          "source": {
+            "type": "case",
+            "caseID": "ge-gi",
+            "limit": 10
+          },
+          "kinds": [
+            "case.find",
+            "case.complete",
+            "word.readMatch",
+            "word.pictureMatch",
+            "word.build.syllables",
+            "word.dictation.syllables",
+            "word.dictation.letters"
+          ]
+        },
+        {
+          "id": "s-caso-gue-gui",
+          "title": "Palavras com {x}",
+          "titleEN": "Words with {x}",
+          "emoji": "🎸",
+          "source": {
+            "type": "case",
+            "caseID": "gue-gui",
+            "limit": 10
+          },
+          "kinds": [
+            "case.find",
+            "case.complete",
+            "word.readMatch",
+            "word.pictureMatch",
+            "word.build.syllables",
+            "word.dictation.syllables",
+            "word.dictation.letters"
+          ]
+        },
+        {
+          "id": "s-palavras-2-4",
+          "title": "Palavras 8",
+          "titleEN": "Words 8",
+          "emoji": "📖",
+          "source": {
+            "type": "words",
+            "level": 2,
+            "part": 4,
+            "parts": 6,
+            "limit": 12
+          },
+          "kinds": [
+            "word.clap",
+            "word.countSyllables",
+            "word.build.syllables",
+            "word.missingSyllable",
+            "word.readMatch",
+            "word.pictureMatch",
+            "word.dictation.syllables",
+            "word.dictation.letters"
+          ]
+        },
+        {
+          "id": "s-caso-que-qui",
+          "title": "Palavras com {x}",
+          "titleEN": "Words with {x}",
+          "emoji": "🧀",
+          "source": {
+            "type": "case",
+            "caseID": "que-qui",
+            "limit": 10
+          },
+          "kinds": [
+            "case.find",
+            "case.complete",
+            "word.readMatch",
+            "word.pictureMatch",
+            "word.build.syllables",
+            "word.dictation.syllables",
+            "word.dictation.letters"
+          ]
+        },
+        {
+          "id": "s-caso-nasal-mn",
+          "title": "Palavras com {x}",
+          "titleEN": "Words with {x}",
+          "emoji": "🌉",
+          "source": {
+            "type": "case",
+            "caseID": "nasal-mn",
+            "limit": 10
+          },
+          "kinds": [
+            "case.find",
+            "case.complete",
+            "word.readMatch",
+            "word.pictureMatch",
+            "word.build.syllables",
+            "word.dictation.syllables",
+            "word.dictation.letters"
+          ]
+        },
+        {
+          "id": "s-caso-r-brando",
+          "title": "Palavras com {x}",
+          "titleEN": "Words with {x}",
+          "emoji": "🍐",
+          "source": {
+            "type": "case",
+            "caseID": "r-brando",
+            "limit": 10
+          },
+          "kinds": [
+            "case.find",
+            "case.complete",
+            "word.readMatch",
+            "word.pictureMatch",
+            "word.build.syllables",
+            "word.dictation.syllables",
+            "word.dictation.letters"
+          ]
+        },
+        {
+          "id": "s-palavras-2-5",
+          "title": "Palavras 9",
+          "titleEN": "Words 9",
+          "emoji": "📖",
+          "source": {
+            "type": "words",
+            "level": 2,
+            "part": 5,
+            "parts": 6,
+            "limit": 12
+          },
+          "kinds": [
+            "word.clap",
+            "word.countSyllables",
+            "word.build.syllables",
+            "word.missingSyllable",
+            "word.readMatch",
+            "word.pictureMatch",
+            "word.dictation.syllables",
+            "word.dictation.letters"
+          ]
+        },
+        {
+          "id": "s-caso-s-z",
+          "title": "Palavras com {x}",
+          "titleEN": "Words with {x}",
+          "emoji": "🏠",
+          "source": {
+            "type": "case",
+            "caseID": "s-z",
+            "limit": 10
+          },
+          "kinds": [
+            "case.find",
+            "case.complete",
+            "word.readMatch",
+            "word.pictureMatch",
+            "word.build.syllables",
+            "word.dictation.syllables",
+            "word.dictation.letters"
+          ]
+        },
+        {
+          "id": "s-caso-x-ch",
+          "title": "Palavras com {x}",
+          "titleEN": "Words with {x}",
+          "emoji": "🐟",
+          "source": {
+            "type": "case",
+            "caseID": "x-ch",
+            "limit": 10
+          },
+          "kinds": [
+            "case.find",
+            "case.complete",
+            "word.readMatch",
+            "word.pictureMatch",
+            "word.build.syllables",
+            "word.dictation.syllables",
+            "word.dictation.letters"
+          ]
+        },
+        {
+          "id": "s-caso-til",
+          "title": "Palavras com {x}",
+          "titleEN": "Words with {x}",
+          "emoji": "🍞",
+          "source": {
+            "type": "case",
+            "caseID": "til",
+            "limit": 10
+          },
+          "kinds": [
+            "case.find",
+            "case.complete",
+            "word.readMatch",
+            "word.pictureMatch",
+            "word.build.syllables",
+            "word.dictation.syllables",
+            "word.dictation.letters"
+          ]
+        },
+        {
+          "id": "s-palavras-2-6",
+          "title": "Palavras 10",
+          "titleEN": "Words 10",
+          "emoji": "📖",
+          "source": {
+            "type": "words",
+            "level": 2,
+            "part": 6,
+            "parts": 6,
+            "limit": 12
+          },
+          "kinds": [
+            "word.clap",
+            "word.countSyllables",
+            "word.build.syllables",
+            "word.missingSyllable",
+            "word.readMatch",
+            "word.pictureMatch",
+            "word.dictation.syllables",
+            "word.dictation.letters"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stories",
+      "title": "Frases e histórias",
+      "titleEN": "Sentences and stories",
+      "emoji": "📚",
+      "units": [
+        {
+          "id": "f-frases-1-1",
+          "title": "Frases 1",
+          "titleEN": "Sentences 1",
+          "emoji": "💬",
+          "source": {
+            "type": "sentences",
+            "level": 1,
+            "part": 1,
+            "parts": 2,
+            "limit": 13
+          },
+          "kinds": [
+            "sent.order",
+            "sent.complete",
+            "sent.matchPicture",
+            "sent.pictureMatch",
+            "sent.listenOrder"
+          ]
+        },
+        {
+          "id": "f-historia-um-dia-na-praia",
+          "title": "",
+          "titleEN": "",
+          "emoji": "📚",
+          "source": {
+            "type": "story",
+            "story": "um-dia-na-praia"
+          },
+          "kinds": [
+            "story.read",
+            "story.question"
+          ]
+        },
+        {
+          "id": "f-historia-o-gato-farofias",
+          "title": "",
+          "titleEN": "",
+          "emoji": "📚",
+          "source": {
+            "type": "story",
+            "story": "o-gato-farofias"
+          },
+          "kinds": [
+            "story.read",
+            "story.question"
+          ]
+        },
+        {
+          "id": "f-frases-1-2",
+          "title": "Frases 2",
+          "titleEN": "Sentences 2",
+          "emoji": "💬",
+          "source": {
+            "type": "sentences",
+            "level": 1,
+            "part": 2,
+            "parts": 2,
+            "limit": 13
+          },
+          "kinds": [
+            "sent.order",
+            "sent.complete",
+            "sent.matchPicture",
+            "sent.pictureMatch",
+            "sent.listenOrder"
+          ]
+        },
+        {
+          "id": "f-historia-no-mercado",
+          "title": "",
+          "titleEN": "",
+          "emoji": "📚",
+          "source": {
+            "type": "story",
+            "story": "no-mercado"
+          },
+          "kinds": [
+            "story.read",
+            "story.question"
+          ]
+        },
+        {
+          "id": "f-historia-a-vaca-malhada",
+          "title": "",
+          "titleEN": "",
+          "emoji": "📚",
+          "source": {
+            "type": "story",
+            "story": "a-vaca-malhada"
+          },
+          "kinds": [
+            "story.read",
+            "story.question"
+          ]
+        },
+        {
+          "id": "f-frases-2-1",
+          "title": "Frases 3",
+          "titleEN": "Sentences 3",
+          "emoji": "💬",
+          "source": {
+            "type": "sentences",
+            "level": 2,
+            "part": 1,
+            "parts": 2,
+            "limit": 13
+          },
+          "kinds": [
+            "sent.order",
+            "sent.complete",
+            "sent.matchPicture",
+            "sent.pictureMatch",
+            "sent.listenOrder"
+          ]
+        },
+        {
+          "id": "f-historia-o-eletrico-amarelo",
+          "title": "",
+          "titleEN": "",
+          "emoji": "📚",
+          "source": {
+            "type": "story",
+            "story": "o-eletrico-amarelo"
+          },
+          "kinds": [
+            "story.read",
+            "story.question"
+          ]
+        },
+        {
+          "id": "f-historia-a-festa-do-bairro",
+          "title": "",
+          "titleEN": "",
+          "emoji": "📚",
+          "source": {
+            "type": "story",
+            "story": "a-festa-do-bairro"
+          },
+          "kinds": [
+            "story.read",
+            "story.question"
+          ]
+        },
+        {
+          "id": "f-frases-2-2",
+          "title": "Frases 4",
+          "titleEN": "Sentences 4",
+          "emoji": "💬",
+          "source": {
+            "type": "sentences",
+            "level": 2,
+            "part": 2,
+            "parts": 2,
+            "limit": 13
+          },
+          "kinds": [
+            "sent.order",
+            "sent.complete",
+            "sent.matchPicture",
+            "sent.pictureMatch",
+            "sent.listenOrder"
+          ]
+        },
+        {
+          "id": "f-historia-um-dia-de-chuva",
+          "title": "",
+          "titleEN": "",
+          "emoji": "📚",
+          "source": {
+            "type": "story",
+            "story": "um-dia-de-chuva"
+          },
+          "kinds": [
+            "story.read",
+            "story.question"
+          ]
+        },
+        {
+          "id": "f-historia-a-horta-da-escola",
+          "title": "",
+          "titleEN": "",
+          "emoji": "📚",
+          "source": {
+            "type": "story",
+            "story": "a-horta-da-escola"
+          },
+          "kinds": [
+            "story.read",
+            "story.question"
+          ]
+        },
+        {
+          "id": "f-frases-3-1",
+          "title": "Frases 5",
+          "titleEN": "Sentences 5",
+          "emoji": "💬",
+          "source": {
+            "type": "sentences",
+            "level": 3,
+            "part": 1,
+            "parts": 2,
+            "limit": 13
+          },
+          "kinds": [
+            "sent.order",
+            "sent.complete",
+            "sent.matchPicture",
+            "sent.pictureMatch",
+            "sent.listenOrder"
+          ]
+        },
+        {
+          "id": "f-historia-as-cerejas-da-aldeia",
+          "title": "",
+          "titleEN": "",
+          "emoji": "📚",
+          "source": {
+            "type": "story",
+            "story": "as-cerejas-da-aldeia"
+          },
+          "kinds": [
+            "story.read",
+            "story.question"
+          ]
+        },
+        {
+          "id": "f-historia-o-barco-do-tio-vasco",
+          "title": "",
+          "titleEN": "",
+          "emoji": "📚",
+          "source": {
+            "type": "story",
+            "story": "o-barco-do-tio-vasco"
+          },
+          "kinds": [
+            "story.read",
+            "story.question"
+          ]
+        },
+        {
+          "id": "f-frases-3-2",
+          "title": "Frases 6",
+          "titleEN": "Sentences 6",
+          "emoji": "💬",
+          "source": {
+            "type": "sentences",
+            "level": 3,
+            "part": 2,
+            "parts": 2,
+            "limit": 13
+          },
+          "kinds": [
+            "sent.order",
+            "sent.complete",
+            "sent.matchPicture",
+            "sent.pictureMatch",
+            "sent.listenOrder"
+          ]
+        },
+        {
+          "id": "f-historia-o-ninho-das-cegonhas",
+          "title": "",
+          "titleEN": "",
+          "emoji": "📚",
+          "source": {
+            "type": "story",
+            "story": "o-ninho-das-cegonhas"
+          },
+          "kinds": [
+            "story.read",
+            "story.question"
+          ]
+        },
+        {
+          "id": "f-historia-o-magusto-da-escola",
+          "title": "",
+          "titleEN": "",
+          "emoji": "📚",
+          "source": {
+            "type": "story",
+            "story": "o-magusto-da-escola"
+          },
+          "kinds": [
+            "story.read",
+            "story.question"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maths",
+      "title": "Números e contas",
+      "titleEN": "Numbers and sums",
+      "emoji": "🔢",
+      "units": [
+        {
+          "id": "m-contar-5",
+          "title": "Contar até 5",
+          "titleEN": "Counting to 5",
+          "emoji": "🖐️",
+          "source": {
+            "type": "numbers",
+            "min": 1,
+            "max": 5
+          },
+          "kinds": [
+            "num.count",
+            "num.tapCount",
+            "num.find",
+            "num.trace"
+          ]
+        },
+        {
+          "id": "m-contar-10",
+          "title": "Contar até 10",
+          "titleEN": "Counting to 10",
+          "emoji": "🔟",
+          "source": {
+            "type": "numbers",
+            "min": 6,
+            "max": 10
+          },
+          "kinds": [
+            "num.count",
+            "num.tapCount",
+            "num.find",
+            "num.trace"
+          ]
+        },
+        {
+          "id": "m-comparar-10",
+          "title": "Mais e menos",
+          "titleEN": "More and fewer",
+          "emoji": "⚖️",
+          "source": {
+            "type": "comparisons",
+            "min": 1,
+            "max": 10
+          },
+          "kinds": [
+            "num.compare.groups",
+            "num.compare.numbers"
+          ]
+        },
+        {
+          "id": "m-ordenar-10",
+          "title": "Ordenar até 10",
+          "titleEN": "Ordering up to 10",
+          "emoji": "🪜",
+          "source": {
+            "type": "sequences",
+            "min": 1,
+            "max": 10
+          },
+          "kinds": [
+            "num.order",
+            "num.sequence"
+          ]
+        },
+        {
+          "id": "m-somar-5",
+          "title": "Somar até 5",
+          "titleEN": "Adding up to 5",
+          "emoji": "➕",
+          "source": {
+            "type": "add",
+            "min": 2,
+            "max": 5,
+            "mode": "basic"
+          },
+          "kinds": [
+            "add"
+          ]
+        },
+        {
+          "id": "m-subtrair-5",
+          "title": "Subtrair até 5",
+          "titleEN": "Subtracting up to 5",
+          "emoji": "➖",
+          "source": {
+            "type": "sub",
+            "min": 2,
+            "max": 5,
+            "mode": "basic"
+          },
+          "kinds": [
+            "sub"
+          ]
+        },
+        {
+          "id": "m-somar-10",
+          "title": "Somar até 10",
+          "titleEN": "Adding up to 10",
+          "emoji": "➕",
+          "source": {
+            "type": "add",
+            "min": 6,
+            "max": 10,
+            "mode": "basic"
+          },
+          "kinds": [
+            "add"
+          ]
+        },
+        {
+          "id": "m-subtrair-10",
+          "title": "Subtrair até 10",
+          "titleEN": "Subtracting up to 10",
+          "emoji": "➖",
+          "source": {
+            "type": "sub",
+            "min": 6,
+            "max": 10,
+            "mode": "basic",
+            "limit": 20
+          },
+          "kinds": [
+            "sub"
+          ]
+        },
+        {
+          "id": "m-problemas-1",
+          "title": "Problemas 1",
+          "titleEN": "Problems 1",
+          "emoji": "🧠",
+          "source": {
+            "type": "problems",
+            "level": 1
+          },
+          "kinds": [
+            "problem"
+          ]
+        },
+        {
+          "id": "m-figuras",
+          "title": "Figuras",
+          "titleEN": "Shapes",
+          "emoji": "🔺",
+          "source": {
+            "type": "shapes"
+          },
+          "kinds": [
+            "shape.name",
+            "shape.find",
+            "shape.sides"
+          ]
+        },
+        {
+          "id": "m-padroes",
+          "title": "Padrões",
+          "titleEN": "Patterns",
+          "emoji": "🎨",
+          "source": {
+            "type": "patterns",
+            "mode": "symbols"
+          },
+          "kinds": [
+            "pattern.next"
+          ]
+        },
+        {
+          "id": "m-contar-20",
+          "title": "Contar até 20",
+          "titleEN": "Counting to 20",
+          "emoji": "🧮",
+          "source": {
+            "type": "numbers",
+            "min": 11,
+            "max": 20
+          },
+          "kinds": [
+            "num.count",
+            "num.find",
+            "num.tapCount"
+          ]
+        },
+        {
+          "id": "m-ordenar-20",
+          "title": "Ordenar até 20",
+          "titleEN": "Ordering up to 20",
+          "emoji": "🪜",
+          "source": {
+            "type": "sequences",
+            "min": 11,
+            "max": 20
+          },
+          "kinds": [
+            "num.order",
+            "num.sequence"
+          ]
+        },
+        {
+          "id": "m-pares",
+          "title": "Pares e ímpares",
+          "titleEN": "Even and odd",
+          "emoji": "👟",
+          "source": {
+            "type": "parity",
+            "min": 1,
+            "max": 20,
+            "limit": 14
+          },
+          "kinds": [
+            "num.parity"
+          ]
+        },
+        {
+          "id": "m-somar-20",
+          "title": "Somar até 20",
+          "titleEN": "Adding up to 20",
+          "emoji": "➕",
+          "source": {
+            "type": "add",
+            "min": 11,
+            "max": 20,
+            "mode": "basic",
+            "limit": 20
+          },
+          "kinds": [
+            "add"
+          ]
+        },
+        {
+          "id": "m-subtrair-20",
+          "title": "Subtrair até 20",
+          "titleEN": "Subtracting up to 20",
+          "emoji": "➖",
+          "source": {
+            "type": "sub",
+            "min": 11,
+            "max": 20,
+            "mode": "basic",
+            "limit": 20
+          },
+          "kinds": [
+            "sub"
+          ]
+        },
+        {
+          "id": "m-problemas-2",
+          "title": "Problemas 2",
+          "titleEN": "Problems 2",
+          "emoji": "🧠",
+          "source": {
+            "type": "problems",
+            "level": 2
+          },
+          "kinds": [
+            "problem"
+          ]
+        },
+        {
+          "id": "m-dezenas",
+          "title": "Dezenas e unidades",
+          "titleEN": "Tens and ones",
+          "emoji": "🧱",
+          "source": {
+            "type": "tens",
+            "min": 10,
+            "max": 99,
+            "limit": 14
+          },
+          "kinds": [
+            "num.tensUnits",
+            "num.compose"
+          ]
+        },
+        {
+          "id": "m-contar-100",
+          "title": "Números até 100",
+          "titleEN": "Numbers up to 100",
+          "emoji": "💯",
+          "source": {
+            "type": "sequences",
+            "min": 21,
+            "max": 100,
+            "limit": 16
+          },
+          "kinds": [
+            "num.find",
+            "num.sequence",
+            "num.order"
+          ]
+        },
+        {
+          "id": "m-comparar-100",
+          "title": "Comparar até 100",
+          "titleEN": "Comparing up to 100",
+          "emoji": "⚖️",
+          "source": {
+            "type": "comparisons",
+            "min": 21,
+            "max": 100,
+            "limit": 12
+          },
+          "kinds": [
+            "num.compare.numbers"
+          ]
+        },
+        {
+          "id": "m-sequencias",
+          "title": "Contar de 2 em 2, de 5 em 5",
+          "titleEN": "Counting in twos and fives",
+          "emoji": "🐸",
+          "source": {
+            "type": "patterns",
+            "mode": "numbers"
+          },
+          "kinds": [
+            "pattern.next"
+          ]
+        },
+        {
+          "id": "m-somar-dezenas",
+          "title": "Somar dezenas",
+          "titleEN": "Adding tens",
+          "emoji": "➕",
+          "source": {
+            "type": "add",
+            "min": 20,
+            "max": 100,
+            "mode": "tens",
+            "limit": 14
+          },
+          "kinds": [
+            "add"
+          ]
+        },
+        {
+          "id": "m-subtrair-dezenas",
+          "title": "Subtrair dezenas",
+          "titleEN": "Subtracting tens",
+          "emoji": "➖",
+          "source": {
+            "type": "sub",
+            "min": 20,
+            "max": 100,
+            "mode": "tens",
+            "limit": 14
+          },
+          "kinds": [
+            "sub"
+          ]
+        },
+        {
+          "id": "m-somar-100",
+          "title": "Somar até 100",
+          "titleEN": "Adding up to 100",
+          "emoji": "➕",
+          "source": {
+            "type": "add",
+            "min": 20,
+            "max": 100,
+            "mode": "noCarry",
+            "limit": 16
+          },
+          "kinds": [
+            "add"
+          ]
+        },
+        {
+          "id": "m-subtrair-100",
+          "title": "Subtrair até 100",
+          "titleEN": "Subtracting up to 100",
+          "emoji": "➖",
+          "source": {
+            "type": "sub",
+            "min": 20,
+            "max": 100,
+            "mode": "noCarry",
+            "limit": 16
+          },
+          "kinds": [
+            "sub"
+          ]
+        },
+        {
+          "id": "m-tabuada-2",
+          "title": "Tabuada do {x}",
+          "titleEN": "The {x} times table",
+          "emoji": "✖️",
+          "source": {
+            "type": "mul",
+            "table": 2
+          },
+          "kinds": [
+            "mul",
+            "mul.groups"
+          ]
+        },
+        {
+          "id": "m-tabuada-5",
+          "title": "Tabuada do {x}",
+          "titleEN": "The {x} times table",
+          "emoji": "✖️",
+          "source": {
+            "type": "mul",
+            "table": 5
+          },
+          "kinds": [
+            "mul",
+            "mul.groups"
+          ]
+        },
+        {
+          "id": "m-tabuada-10",
+          "title": "Tabuada do {x}",
+          "titleEN": "The {x} times table",
+          "emoji": "✖️",
+          "source": {
+            "type": "mul",
+            "table": 10
+          },
+          "kinds": [
+            "mul",
+            "mul.groups"
+          ]
+        },
+        {
+          "id": "m-dinheiro-1",
+          "title": "Moedas",
+          "titleEN": "Coins",
+          "emoji": "🪙",
+          "source": {
+            "type": "money",
+            "items": [
+              "5",
+              "7",
+              "10",
+              "15",
+              "20",
+              "30",
+              "50",
+              "60",
+              "70",
+              "80"
+            ]
+          },
+          "kinds": [
+            "money.count",
+            "money.pay"
+          ]
+        },
+        {
+          "id": "m-dinheiro-2",
+          "title": "Euros e cêntimos",
+          "titleEN": "Euros and cents",
+          "emoji": "💶",
+          "source": {
+            "type": "money",
+            "items": [
+              "100",
+              "120",
+              "150",
+              "200",
+              "250",
+              "300",
+              "350",
+              "500",
+              "700",
+              "1000"
+            ]
+          },
+          "kinds": [
+            "money.count",
+            "money.pay"
+          ]
+        },
+        {
+          "id": "m-tabuada-3",
+          "title": "Tabuada do {x}",
+          "titleEN": "The {x} times table",
+          "emoji": "✖️",
+          "source": {
+            "type": "mul",
+            "table": 3
+          },
+          "kinds": [
+            "mul",
+            "mul.groups"
+          ]
+        },
+        {
+          "id": "m-tabuada-4",
+          "title": "Tabuada do {x}",
+          "titleEN": "The {x} times table",
+          "emoji": "✖️",
+          "source": {
+            "type": "mul",
+            "table": 4
+          },
+          "kinds": [
+            "mul",
+            "mul.groups"
+          ]
+        },
+        {
+          "id": "m-horas-1",
+          "title": "Horas certas",
+          "titleEN": "O'clock",
+          "emoji": "🕒",
+          "source": {
+            "type": "clock",
+            "mode": "hours"
+          },
+          "kinds": [
+            "clock.read",
+            "clock.digital"
+          ]
+        },
+        {
+          "id": "m-horas-2",
+          "title": "Meias horas",
+          "titleEN": "Half hours",
+          "emoji": "🕧",
+          "source": {
+            "type": "clock",
+            "mode": "halves"
+          },
+          "kinds": [
+            "clock.read",
+            "clock.digital"
+          ]
+        },
+        {
+          "id": "m-horas-3",
+          "title": "Quartos de hora",
+          "titleEN": "Quarter hours",
+          "emoji": "🕘",
+          "source": {
+            "type": "clock",
+            "mode": "quarters",
+            "limit": 14
+          },
+          "kinds": [
+            "clock.read",
+            "clock.digital"
+          ]
+        },
+        {
+          "id": "m-problemas-3",
+          "title": "Problemas 3",
+          "titleEN": "Problems 3",
+          "emoji": "🧠",
+          "source": {
+            "type": "problems",
+            "level": 3
+          },
+          "kinds": [
+            "problem"
+          ]
+        }
+      ]
+    }
+  ]
+}

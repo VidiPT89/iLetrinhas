@@ -1,0 +1,906 @@
+{
+  "sentences": [
+    {
+      "id": "s001",
+      "text": "O pato nada.",
+      "emoji": "🦆",
+      "blankIndex": 1,
+      "distractors": [
+        "dado",
+        "bule"
+      ],
+      "level": 1
+    },
+    {
+      "id": "s002",
+      "text": "A mala pesa muito.",
+      "emoji": "🧳",
+      "blankIndex": 1,
+      "distractors": [
+        "pena",
+        "folha"
+      ],
+      "level": 1
+    },
+    {
+      "id": "s003",
+      "text": "O gato bebe leite.",
+      "emoji": "🐱",
+      "blankIndex": 3,
+      "distractors": [
+        "sapato",
+        "janela"
+      ],
+      "level": 1
+    },
+    {
+      "id": "s004",
+      "text": "A Rita come sopa.",
+      "emoji": "🥣",
+      "blankIndex": 3,
+      "distractors": [
+        "pedra",
+        "meia"
+      ],
+      "level": 1
+    },
+    {
+      "id": "s005",
+      "text": "O carro tem rodas.",
+      "emoji": "🚗",
+      "blankIndex": 3,
+      "distractors": [
+        "penas",
+        "folhas"
+      ],
+      "level": 1
+    },
+    {
+      "id": "s006",
+      "text": "A lua dá luz.",
+      "emoji": "🌙",
+      "blankIndex": 1,
+      "distractors": [
+        "bota",
+        "uva"
+      ],
+      "level": 1
+    },
+    {
+      "id": "s007",
+      "text": "O sapo salta muito.",
+      "emoji": "🐸",
+      "blankIndex": 2,
+      "distractors": [
+        "lê",
+        "pinta"
+      ],
+      "level": 1
+    },
+    {
+      "id": "s008",
+      "text": "A bola rola.",
+      "emoji": "⚽",
+      "blankIndex": 2,
+      "distractors": [
+        "dorme",
+        "come"
+      ],
+      "level": 1
+    },
+    {
+      "id": "s009",
+      "text": "O bebé toma banho.",
+      "emoji": "🛁",
+      "blankIndex": 3,
+      "distractors": [
+        "telhado",
+        "sapato"
+      ],
+      "level": 1
+    },
+    {
+      "id": "s010",
+      "text": "A vaca dá leite.",
+      "emoji": "🐄",
+      "blankIndex": 1,
+      "distractors": [
+        "mesa",
+        "bota"
+      ],
+      "level": 1
+    },
+    {
+      "id": "s011",
+      "text": "A menina lê muito.",
+      "emoji": "📖",
+      "blankIndex": 2,
+      "distractors": [
+        "voa",
+        "ladra"
+      ],
+      "level": 1
+    },
+    {
+      "id": "s012",
+      "text": "O galo canta cedo.",
+      "emoji": "🐓",
+      "blankIndex": 1,
+      "distractors": [
+        "bolo",
+        "dado"
+      ],
+      "level": 1
+    },
+    {
+      "id": "s013",
+      "text": "A uva é doce.",
+      "emoji": "🍇",
+      "blankIndex": 1,
+      "distractors": [
+        "mota",
+        "rede"
+      ],
+      "level": 1
+    },
+    {
+      "id": "s014",
+      "text": "A avó faz bolos.",
+      "emoji": "🍰",
+      "blankIndex": 3,
+      "distractors": [
+        "nuvens",
+        "ruas"
+      ],
+      "level": 1
+    },
+    {
+      "id": "s015",
+      "text": "O cão ladra muito.",
+      "emoji": "🐶",
+      "blankIndex": 2,
+      "distractors": [
+        "mia",
+        "voa"
+      ],
+      "level": 1
+    },
+    {
+      "id": "s016",
+      "text": "O rato come queijo.",
+      "emoji": "🐭",
+      "blankIndex": 3,
+      "distractors": [
+        "pedra",
+        "lume"
+      ],
+      "level": 1
+    },
+    {
+      "id": "s017",
+      "text": "O sol é amarelo.",
+      "emoji": "☀️",
+      "blankIndex": 1,
+      "distractors": [
+        "mar",
+        "rato"
+      ],
+      "level": 1
+    },
+    {
+      "id": "s018",
+      "text": "A tia toca viola.",
+      "emoji": "🎸",
+      "blankIndex": 3,
+      "distractors": [
+        "batata",
+        "panela"
+      ],
+      "level": 1
+    },
+    {
+      "id": "s019",
+      "text": "Eu como pão.",
+      "emoji": "🍞",
+      "blankIndex": 1,
+      "distractors": [
+        "visto",
+        "leio"
+      ],
+      "level": 1
+    },
+    {
+      "id": "s020",
+      "text": "O peixe nada bem.",
+      "emoji": "🐟",
+      "blankIndex": 1,
+      "distractors": [
+        "sapato",
+        "telhado"
+      ],
+      "level": 1
+    },
+    {
+      "id": "s021",
+      "text": "O avô usa boné.",
+      "emoji": "🧢",
+      "blankIndex": 3,
+      "distractors": [
+        "panela",
+        "janela"
+      ],
+      "level": 1
+    },
+    {
+      "id": "s022",
+      "text": "A mota faz barulho.",
+      "emoji": "🏍️",
+      "blankIndex": 1,
+      "distractors": [
+        "flor",
+        "sopa"
+      ],
+      "level": 1
+    },
+    {
+      "id": "s023",
+      "text": "O pai frita ovos.",
+      "emoji": "🍳",
+      "blankIndex": 3,
+      "distractors": [
+        "botas",
+        "livros"
+      ],
+      "level": 1
+    },
+    {
+      "id": "s024",
+      "text": "O urso come mel.",
+      "emoji": "🐻",
+      "blankIndex": 3,
+      "distractors": [
+        "tijolo",
+        "papel"
+      ],
+      "level": 1
+    },
+    {
+      "id": "s025",
+      "text": "A casa tem janelas.",
+      "emoji": "🏠",
+      "blankIndex": 3,
+      "distractors": [
+        "orelhas",
+        "patas"
+      ],
+      "level": 1
+    },
+    {
+      "id": "s026",
+      "text": "O macaco come banana.",
+      "emoji": "🐒",
+      "blankIndex": 3,
+      "distractors": [
+        "mesa",
+        "cadeira"
+      ],
+      "level": 1
+    },
+    {
+      "id": "s027",
+      "text": "A Leonor vai para a escola.",
+      "emoji": "🏫",
+      "blankIndex": 5,
+      "distractors": [
+        "lua",
+        "panela"
+      ],
+      "level": 2
+    },
+    {
+      "id": "s028",
+      "text": "O autocarro chega à paragem.",
+      "emoji": "🚌",
+      "blankIndex": 1,
+      "distractors": [
+        "peixe",
+        "bolo"
+      ],
+      "level": 2
+    },
+    {
+      "id": "s029",
+      "text": "O elétrico sobe a rua.",
+      "emoji": "🚋",
+      "blankIndex": 2,
+      "distractors": [
+        "come",
+        "bebe"
+      ],
+      "level": 2
+    },
+    {
+      "id": "s030",
+      "text": "O comboio passa na ponte.",
+      "emoji": "🚂",
+      "blankIndex": 4,
+      "distractors": [
+        "sopa",
+        "gaveta"
+      ],
+      "level": 2
+    },
+    {
+      "id": "s031",
+      "text": "A mãe compra laranjas no mercado.",
+      "emoji": "🍊",
+      "blankIndex": 3,
+      "distractors": [
+        "nuvens",
+        "estrelas"
+      ],
+      "level": 2
+    },
+    {
+      "id": "s032",
+      "text": "Eu adoro pastéis de nata.",
+      "emoji": "🍮",
+      "blankIndex": 2,
+      "distractors": [
+        "pedras",
+        "sapatos"
+      ],
+      "level": 2
+    },
+    {
+      "id": "s033",
+      "text": "A avó rega as couves.",
+      "emoji": "🥬",
+      "blankIndex": 2,
+      "distractors": [
+        "canta",
+        "veste"
+      ],
+      "level": 2
+    },
+    {
+      "id": "s034",
+      "text": "O Vasco anda de bicicleta.",
+      "emoji": "🚲",
+      "blankIndex": 4,
+      "distractors": [
+        "sopa",
+        "janela"
+      ],
+      "level": 2
+    },
+    {
+      "id": "s035",
+      "text": "A chuva molha a rua.",
+      "emoji": "🌧️",
+      "blankIndex": 1,
+      "distractors": [
+        "mesa",
+        "lua"
+      ],
+      "level": 2
+    },
+    {
+      "id": "s036",
+      "text": "O vento leva o chapéu.",
+      "emoji": "🌬️",
+      "blankIndex": 4,
+      "distractors": [
+        "prédio",
+        "rio"
+      ],
+      "level": 2
+    },
+    {
+      "id": "s037",
+      "text": "Eu lavo os dentes à noite.",
+      "emoji": "🪥",
+      "blankIndex": 3,
+      "distractors": [
+        "livros",
+        "telhados"
+      ],
+      "level": 2
+    },
+    {
+      "id": "s038",
+      "text": "A Marta bebe sumo ao pequeno-almoço.",
+      "emoji": "🧃",
+      "blankIndex": 2,
+      "distractors": [
+        "pinta",
+        "veste"
+      ],
+      "level": 2
+    },
+    {
+      "id": "s039",
+      "text": "A professora escreve no quadro.",
+      "emoji": "👩‍🏫",
+      "blankIndex": 4,
+      "distractors": [
+        "rio",
+        "queijo"
+      ],
+      "level": 2
+    },
+    {
+      "id": "s040",
+      "text": "O Tomás pinta com tinta azul.",
+      "emoji": "🎨",
+      "blankIndex": 4,
+      "distractors": [
+        "manteiga",
+        "areia"
+      ],
+      "level": 2
+    },
+    {
+      "id": "s041",
+      "text": "O barco sai do porto cedo.",
+      "emoji": "⛵",
+      "blankIndex": 1,
+      "distractors": [
+        "bolo",
+        "livro"
+      ],
+      "level": 2
+    },
+    {
+      "id": "s042",
+      "text": "O pássaro canta na árvore.",
+      "emoji": "🐦",
+      "blankIndex": 2,
+      "distractors": [
+        "cozinha",
+        "escreve"
+      ],
+      "level": 2
+    },
+    {
+      "id": "s043",
+      "text": "Nós fazemos um castelo de areia.",
+      "emoji": "🏖️",
+      "blankIndex": 3,
+      "distractors": [
+        "bigode",
+        "jantar"
+      ],
+      "level": 2
+    },
+    {
+      "id": "s044",
+      "text": "O caracol anda muito devagar.",
+      "emoji": "🐌",
+      "blankIndex": 1,
+      "distractors": [
+        "foguetão",
+        "avião"
+      ],
+      "level": 2
+    },
+    {
+      "id": "s045",
+      "text": "A Inês come bolachas ao lanche.",
+      "emoji": "🍪",
+      "blankIndex": 3,
+      "distractors": [
+        "botões",
+        "chaves"
+      ],
+      "level": 2
+    },
+    {
+      "id": "s046",
+      "text": "O avô apanha maçãs no quintal.",
+      "emoji": "🍎",
+      "blankIndex": 3,
+      "distractors": [
+        "peixes",
+        "sapatos"
+      ],
+      "level": 2
+    },
+    {
+      "id": "s047",
+      "text": "A minha cama é muito fofa.",
+      "emoji": "🛏️",
+      "blankIndex": 2,
+      "distractors": [
+        "sopa",
+        "rua"
+      ],
+      "level": 2
+    },
+    {
+      "id": "s048",
+      "text": "O coelho come uma cenoura.",
+      "emoji": "🐰",
+      "blankIndex": 4,
+      "distractors": [
+        "bicicleta",
+        "mochila"
+      ],
+      "level": 2
+    },
+    {
+      "id": "s049",
+      "text": "A ovelha dá lã branca.",
+      "emoji": "🐑",
+      "blankIndex": 1,
+      "distractors": [
+        "formiga",
+        "sardinha"
+      ],
+      "level": 2
+    },
+    {
+      "id": "s050",
+      "text": "O relógio marca as horas.",
+      "emoji": "⏰",
+      "blankIndex": 1,
+      "distractors": [
+        "tapete",
+        "gelado"
+      ],
+      "level": 2
+    },
+    {
+      "id": "s051",
+      "text": "A minha mochila tem duas alças.",
+      "emoji": "🎒",
+      "blankIndex": 2,
+      "distractors": [
+        "banana",
+        "lua"
+      ],
+      "level": 2
+    },
+    {
+      "id": "s052",
+      "text": "O gelado derrete ao sol.",
+      "emoji": "🍦",
+      "blankIndex": 1,
+      "distractors": [
+        "martelo",
+        "portão"
+      ],
+      "level": 2
+    },
+    {
+      "id": "s053",
+      "text": "As estrelas brilham no céu.",
+      "emoji": "⭐",
+      "blankIndex": 1,
+      "distractors": [
+        "batatas",
+        "galinhas"
+      ],
+      "level": 2
+    },
+    {
+      "id": "s054",
+      "text": "O bombeiro apaga o fogo.",
+      "emoji": "🚒",
+      "blankIndex": 4,
+      "distractors": [
+        "mar",
+        "pão"
+      ],
+      "level": 2
+    },
+    {
+      "id": "s055",
+      "text": "A Marta toca tambor na festa.",
+      "emoji": "🥁",
+      "blankIndex": 3,
+      "distractors": [
+        "cadeira",
+        "sabonete"
+      ],
+      "level": 2
+    },
+    {
+      "id": "s056",
+      "text": "O Rui dorme com o peluche.",
+      "emoji": "🧸",
+      "blankIndex": 2,
+      "distractors": [
+        "voa",
+        "chove"
+      ],
+      "level": 2
+    },
+    {
+      "id": "s057",
+      "text": "A borboleta pousa na flor.",
+      "emoji": "🦋",
+      "blankIndex": 4,
+      "distractors": [
+        "lua",
+        "nuvem"
+      ],
+      "level": 2
+    },
+    {
+      "id": "s058",
+      "text": "O Duarte calça as galochas para saltar nas poças.",
+      "emoji": "🥾",
+      "blankIndex": 4,
+      "distractors": [
+        "panelas",
+        "orelhas"
+      ],
+      "level": 3
+    },
+    {
+      "id": "s059",
+      "text": "O meu tio vai de metro para o trabalho.",
+      "emoji": "🚇",
+      "blankIndex": 5,
+      "distractors": [
+        "baloiço",
+        "escorrega"
+      ],
+      "level": 3
+    },
+    {
+      "id": "s060",
+      "text": "A avó assa castanhas no lume da lareira.",
+      "emoji": "🌰",
+      "blankIndex": 3,
+      "distractors": [
+        "colheres",
+        "almofadas"
+      ],
+      "level": 3
+    },
+    {
+      "id": "s061",
+      "text": "O pescador lança a cana e espera com paciência.",
+      "emoji": "🎣",
+      "blankIndex": 4,
+      "distractors": [
+        "mesa",
+        "escada"
+      ],
+      "level": 3
+    },
+    {
+      "id": "s062",
+      "text": "A lanterna ilumina o caminho quando está escuro.",
+      "emoji": "🔦",
+      "blankIndex": 1,
+      "distractors": [
+        "almofada",
+        "banana"
+      ],
+      "level": 3
+    },
+    {
+      "id": "s063",
+      "text": "As crianças dançam na marcha com arcos e balões.",
+      "emoji": "🎈",
+      "blankIndex": 2,
+      "distractors": [
+        "dormem",
+        "nadam"
+      ],
+      "level": 3
+    },
+    {
+      "id": "s064",
+      "text": "O manjerico da avó cheira muito bem.",
+      "emoji": "🪴",
+      "blankIndex": 1,
+      "distractors": [
+        "martelo",
+        "telhado"
+      ],
+      "level": 3
+    },
+    {
+      "id": "s065",
+      "text": "A minhoca esconde-se debaixo da terra molhada.",
+      "emoji": "🪱",
+      "blankIndex": 1,
+      "distractors": [
+        "girafa",
+        "baleia"
+      ],
+      "level": 3
+    },
+    {
+      "id": "s066",
+      "text": "O cozinheiro usa um chapéu branco muito alto.",
+      "emoji": "👨‍🍳",
+      "blankIndex": 4,
+      "distractors": [
+        "sapato",
+        "tapete"
+      ],
+      "level": 3
+    },
+    {
+      "id": "s067",
+      "text": "A joaninha tem pintas pretas nas asas vermelhas.",
+      "emoji": "🐞",
+      "blankIndex": 3,
+      "distractors": [
+        "rodas",
+        "janelas"
+      ],
+      "level": 3
+    },
+    {
+      "id": "s068",
+      "text": "O carteiro deixa uma carta na nossa caixa.",
+      "emoji": "✉️",
+      "blankIndex": 4,
+      "distractors": [
+        "montanha",
+        "piscina"
+      ],
+      "level": 3
+    },
+    {
+      "id": "s069",
+      "text": "Hoje o Vasco fez anos e soprou as velas.",
+      "emoji": "🎂",
+      "blankIndex": 8,
+      "distractors": [
+        "meias",
+        "paredes"
+      ],
+      "level": 3
+    },
+    {
+      "id": "s070",
+      "text": "A galinha chocou os ovos e nasceram cinco pintainhos.",
+      "emoji": "🐣",
+      "blankIndex": 8,
+      "distractors": [
+        "chapéus",
+        "tijolos"
+      ],
+      "level": 3
+    },
+    {
+      "id": "s071",
+      "text": "O Tomás escreve o nome com um lápis amarelo.",
+      "emoji": "✏️",
+      "blankIndex": 7,
+      "distractors": [
+        "garfo",
+        "sabonete"
+      ],
+      "level": 3
+    },
+    {
+      "id": "s072",
+      "text": "A chave pequenina abre o portão do quintal.",
+      "emoji": "🔑",
+      "blankIndex": 1,
+      "distractors": [
+        "colher",
+        "folha"
+      ],
+      "level": 3
+    },
+    {
+      "id": "s073",
+      "text": "No outono, as folhas caem das árvores.",
+      "emoji": "🍂",
+      "blankIndex": 3,
+      "distractors": [
+        "casas",
+        "vacas"
+      ],
+      "level": 3
+    },
+    {
+      "id": "s074",
+      "text": "O arco-íris aparece quando há sol e chuva.",
+      "emoji": "🌈",
+      "blankIndex": 1,
+      "distractors": [
+        "frigorífico",
+        "autocarro"
+      ],
+      "level": 3
+    },
+    {
+      "id": "s075",
+      "text": "A Leonor guarda as moedas num mealheiro cor-de-rosa.",
+      "emoji": "🪙",
+      "blankIndex": 4,
+      "distractors": [
+        "nuvens",
+        "ondas"
+      ],
+      "level": 3
+    },
+    {
+      "id": "s076",
+      "text": "A médica ouve o coração do Rui a bater.",
+      "emoji": "🩺",
+      "blankIndex": 4,
+      "distractors": [
+        "sapato",
+        "caderno"
+      ],
+      "level": 3
+    },
+    {
+      "id": "s077",
+      "text": "A abelha leva o pólen de flor em flor.",
+      "emoji": "🐝",
+      "blankIndex": 1,
+      "distractors": [
+        "vaca",
+        "tartaruga"
+      ],
+      "level": 3
+    },
+    {
+      "id": "s078",
+      "text": "A tartaruga esconde a cabeça dentro da carapaça.",
+      "emoji": "🐢",
+      "blankIndex": 4,
+      "distractors": [
+        "viola",
+        "panela"
+      ],
+      "level": 3
+    },
+    {
+      "id": "s079",
+      "text": "Ao domingo almoçamos todos em casa dos avós.",
+      "emoji": "🍽️",
+      "blankIndex": 2,
+      "distractors": [
+        "nadamos",
+        "voamos"
+      ],
+      "level": 3
+    },
+    {
+      "id": "s080",
+      "text": "O girassol vira a cabeça para o sol.",
+      "emoji": "🌻",
+      "blankIndex": 1,
+      "distractors": [
+        "tijolo",
+        "garfo"
+      ],
+      "level": 3
+    },
+    {
+      "id": "s081",
+      "text": "A baleia é o maior animal do mar.",
+      "emoji": "🐋",
+      "blankIndex": 1,
+      "distractors": [
+        "formiga",
+        "pulga"
+      ],
+      "level": 3
+    },
+    {
+      "id": "s082",
+      "text": "A Inês leva o guarda-chuva porque vai chover.",
+      "emoji": "☂️",
+      "blankIndex": 4,
+      "distractors": [
+        "frigorífico",
+        "sofá"
+      ],
+      "level": 3
+    }
+  ]
+}

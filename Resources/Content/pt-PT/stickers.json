@@ -1,0 +1,423 @@
+{
+  "groups": [
+    {
+      "id": "animais",
+      "name": "Animais de Portugal",
+      "nameEN": "Animals of Portugal"
+    },
+    {
+      "id": "plantas",
+      "name": "Plantas e frutos",
+      "nameEN": "Plants and fruit"
+    },
+    {
+      "id": "mar",
+      "name": "Mar e rios",
+      "nameEN": "Sea and rivers"
+    },
+    {
+      "id": "comidas",
+      "name": "Comidas",
+      "nameEN": "Food"
+    },
+    {
+      "id": "portugal",
+      "name": "Lugares e tradições",
+      "nameEN": "Places and traditions"
+    }
+  ],
+  "stickers": [
+    {
+      "id": "ourico",
+      "name": "Ouriço-cacheiro",
+      "nameEN": "Hedgehog",
+      "emoji": "🦔",
+      "group": "animais"
+    },
+    {
+      "id": "lobo",
+      "name": "Lobo-ibérico",
+      "nameEN": "Iberian wolf",
+      "emoji": "🐺",
+      "group": "animais"
+    },
+    {
+      "id": "raposa",
+      "name": "Raposa",
+      "nameEN": "Fox",
+      "emoji": "🦊",
+      "group": "animais"
+    },
+    {
+      "id": "coruja",
+      "name": "Coruja",
+      "nameEN": "Owl",
+      "emoji": "🦉",
+      "group": "animais"
+    },
+    {
+      "id": "cegonha",
+      "name": "Cegonha-branca",
+      "nameEN": "White stork",
+      "emoji": "🪿",
+      "group": "animais"
+    },
+    {
+      "id": "aguia",
+      "name": "Águia-imperial",
+      "nameEN": "Imperial eagle",
+      "emoji": "🦅",
+      "group": "animais"
+    },
+    {
+      "id": "javali",
+      "name": "Javali",
+      "nameEN": "Wild boar",
+      "emoji": "🐗",
+      "group": "animais"
+    },
+    {
+      "id": "coelho",
+      "name": "Coelho-bravo",
+      "nameEN": "Wild rabbit",
+      "emoji": "🐇",
+      "group": "animais"
+    },
+    {
+      "id": "veado",
+      "name": "Veado",
+      "nameEN": "Red deer",
+      "emoji": "🦌",
+      "group": "animais"
+    },
+    {
+      "id": "morcego",
+      "name": "Morcego",
+      "nameEN": "Bat",
+      "emoji": "🦇",
+      "group": "animais"
+    },
+    {
+      "id": "flamingo",
+      "name": "Flamingo",
+      "nameEN": "Flamingo",
+      "emoji": "🦩",
+      "group": "animais"
+    },
+    {
+      "id": "lagarto",
+      "name": "Sardão",
+      "nameEN": "Ocellated lizard",
+      "emoji": "🦎",
+      "group": "animais"
+    },
+    {
+      "id": "sobreiro",
+      "name": "Sobreiro",
+      "nameEN": "Cork oak",
+      "emoji": "🌳",
+      "group": "plantas"
+    },
+    {
+      "id": "pinheiro",
+      "name": "Pinheiro-manso",
+      "nameEN": "Stone pine",
+      "emoji": "🌲",
+      "group": "plantas"
+    },
+    {
+      "id": "girassol",
+      "name": "Girassol",
+      "nameEN": "Sunflower",
+      "emoji": "🌻",
+      "group": "plantas"
+    },
+    {
+      "id": "laranja",
+      "name": "Laranja do Algarve",
+      "nameEN": "Algarve orange",
+      "emoji": "🍊",
+      "group": "plantas"
+    },
+    {
+      "id": "cereja",
+      "name": "Cereja do Fundão",
+      "nameEN": "Fundão cherry",
+      "emoji": "🍒",
+      "group": "plantas"
+    },
+    {
+      "id": "castanha",
+      "name": "Castanha",
+      "nameEN": "Chestnut",
+      "emoji": "🌰",
+      "group": "plantas"
+    },
+    {
+      "id": "uva",
+      "name": "Uvas do Douro",
+      "nameEN": "Douro grapes",
+      "emoji": "🍇",
+      "group": "plantas"
+    },
+    {
+      "id": "azeitona",
+      "name": "Azeitona",
+      "nameEN": "Olive",
+      "emoji": "🫒",
+      "group": "plantas"
+    },
+    {
+      "id": "pera",
+      "name": "Pera rocha",
+      "nameEN": "Rocha pear",
+      "emoji": "🍐",
+      "group": "plantas"
+    },
+    {
+      "id": "amendoeira",
+      "name": "Amendoeira em flor",
+      "nameEN": "Almond blossom",
+      "emoji": "🌸",
+      "group": "plantas"
+    },
+    {
+      "id": "manjerico",
+      "name": "Manjerico",
+      "nameEN": "Basil pot",
+      "emoji": "🪴",
+      "group": "plantas"
+    },
+    {
+      "id": "limao",
+      "name": "Limão",
+      "nameEN": "Lemon",
+      "emoji": "🍋",
+      "group": "plantas"
+    },
+    {
+      "id": "golfinho",
+      "name": "Golfinho do Sado",
+      "nameEN": "Sado dolphin",
+      "emoji": "🐬",
+      "group": "mar"
+    },
+    {
+      "id": "polvo",
+      "name": "Polvo",
+      "nameEN": "Octopus",
+      "emoji": "🐙",
+      "group": "mar"
+    },
+    {
+      "id": "caranguejo",
+      "name": "Caranguejo",
+      "nameEN": "Crab",
+      "emoji": "🦀",
+      "group": "mar"
+    },
+    {
+      "id": "sardinha",
+      "name": "Sardinha",
+      "nameEN": "Sardine",
+      "emoji": "🐟",
+      "group": "mar"
+    },
+    {
+      "id": "baleia",
+      "name": "Baleia dos Açores",
+      "nameEN": "Azores whale",
+      "emoji": "🐋",
+      "group": "mar"
+    },
+    {
+      "id": "tartaruga",
+      "name": "Tartaruga-marinha",
+      "nameEN": "Sea turtle",
+      "emoji": "🐢",
+      "group": "mar"
+    },
+    {
+      "id": "concha",
+      "name": "Concha",
+      "nameEN": "Seashell",
+      "emoji": "🐚",
+      "group": "mar"
+    },
+    {
+      "id": "lontra",
+      "name": "Lontra",
+      "nameEN": "Otter",
+      "emoji": "🦦",
+      "group": "mar"
+    },
+    {
+      "id": "foca",
+      "name": "Lobo-marinho",
+      "nameEN": "Monk seal",
+      "emoji": "🦭",
+      "group": "mar"
+    },
+    {
+      "id": "camarao",
+      "name": "Camarão",
+      "nameEN": "Prawn",
+      "emoji": "🦐",
+      "group": "mar"
+    },
+    {
+      "id": "pao",
+      "name": "Pão alentejano",
+      "nameEN": "Alentejo bread",
+      "emoji": "🍞",
+      "group": "comidas"
+    },
+    {
+      "id": "queijo",
+      "name": "Queijo da Serra",
+      "nameEN": "Serra cheese",
+      "emoji": "🧀",
+      "group": "comidas"
+    },
+    {
+      "id": "pastel",
+      "name": "Pastel de nata",
+      "nameEN": "Custard tart",
+      "emoji": "🥧",
+      "group": "comidas"
+    },
+    {
+      "id": "sopa",
+      "name": "Caldo verde",
+      "nameEN": "Kale soup",
+      "emoji": "🍲",
+      "group": "comidas"
+    },
+    {
+      "id": "mel",
+      "name": "Mel",
+      "nameEN": "Honey",
+      "emoji": "🍯",
+      "group": "comidas"
+    },
+    {
+      "id": "ovo",
+      "name": "Ovos moles",
+      "nameEN": "Sweet egg treats",
+      "emoji": "🥚",
+      "group": "comidas"
+    },
+    {
+      "id": "bolo",
+      "name": "Bolo-rei",
+      "nameEN": "King cake",
+      "emoji": "🎂",
+      "group": "comidas"
+    },
+    {
+      "id": "arroz",
+      "name": "Arroz-doce",
+      "nameEN": "Rice pudding",
+      "emoji": "🍚",
+      "group": "comidas"
+    },
+    {
+      "id": "azeite",
+      "name": "Azeite",
+      "nameEN": "Olive oil",
+      "emoji": "🫙",
+      "group": "comidas"
+    },
+    {
+      "id": "gelado",
+      "name": "Gelado",
+      "nameEN": "Ice cream",
+      "emoji": "🍦",
+      "group": "comidas"
+    },
+    {
+      "id": "castelo",
+      "name": "Castelo de Guimarães",
+      "nameEN": "Guimarães Castle",
+      "emoji": "🏰",
+      "group": "portugal"
+    },
+    {
+      "id": "templo",
+      "name": "Templo romano de Évora",
+      "nameEN": "Roman temple of Évora",
+      "emoji": "🏛️",
+      "group": "portugal"
+    },
+    {
+      "id": "ponte",
+      "name": "Ponte 25 de Abril",
+      "nameEN": "25 de Abril Bridge",
+      "emoji": "🌉",
+      "group": "portugal"
+    },
+    {
+      "id": "eletrico",
+      "name": "Elétrico de Lisboa",
+      "nameEN": "Lisbon tram",
+      "emoji": "🚋",
+      "group": "portugal"
+    },
+    {
+      "id": "barco",
+      "name": "Barco rabelo",
+      "nameEN": "Rabelo boat",
+      "emoji": "⛵",
+      "group": "portugal"
+    },
+    {
+      "id": "galo",
+      "name": "Galo de Barcelos",
+      "nameEN": "Rooster of Barcelos",
+      "emoji": "🐓",
+      "group": "portugal"
+    },
+    {
+      "id": "guitarra",
+      "name": "Guitarra portuguesa",
+      "nameEN": "Portuguese guitar",
+      "emoji": "🎸",
+      "group": "portugal"
+    },
+    {
+      "id": "balao",
+      "name": "Balão de São João",
+      "nameEN": "São João lantern",
+      "emoji": "🏮",
+      "group": "portugal"
+    },
+    {
+      "id": "fogo",
+      "name": "Fogo de artifício",
+      "nameEN": "Fireworks",
+      "emoji": "🎆",
+      "group": "portugal"
+    },
+    {
+      "id": "comboio",
+      "name": "Comboio do Douro",
+      "nameEN": "Douro train",
+      "emoji": "🚂",
+      "group": "portugal"
+    },
+    {
+      "id": "vulcao",
+      "name": "Vulcão do Pico",
+      "nameEN": "Mount Pico",
+      "emoji": "🌋",
+      "group": "portugal"
+    },
+    {
+      "id": "onda",
+      "name": "Ondas da Nazaré",
+      "nameEN": "Waves of Nazaré",
+      "emoji": "🌊",
+      "group": "portugal"
+    }
+  ]
+}

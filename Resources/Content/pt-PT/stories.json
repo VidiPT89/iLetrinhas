@@ -1,0 +1,664 @@
+{
+  "stories": [
+    {
+      "id": "um-dia-na-praia",
+      "title": "Um dia na praia",
+      "setting": "praia",
+      "emoji": "🏖️",
+      "level": 1,
+      "pages": [
+        {
+          "text": "A Rita vai à praia.",
+          "emoji": "🏖️"
+        },
+        {
+          "text": "Ela leva o balde amarelo.",
+          "emoji": "🪣"
+        },
+        {
+          "text": "A onda molha o pé da Rita.",
+          "emoji": "🌊"
+        },
+        {
+          "text": "A Rita ri muito!",
+          "emoji": "😄"
+        }
+      ],
+      "questions": [
+        {
+          "text": "Para onde vai a Rita?",
+          "options": [
+            "À escola.",
+            "À praia.",
+            "Ao mercado."
+          ],
+          "answer": 1
+        },
+        {
+          "text": "O que leva a Rita?",
+          "options": [
+            "O balde amarelo.",
+            "A bola azul.",
+            "O livro novo."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "o-gato-farofias",
+      "title": "O gato Farófias",
+      "setting": "casa",
+      "emoji": "🐈",
+      "level": 1,
+      "pages": [
+        {
+          "text": "O Farófias é o gato da avó.",
+          "emoji": "🐈"
+        },
+        {
+          "text": "Ele sobe para a mesa.",
+          "emoji": "🪑"
+        },
+        {
+          "text": "O gato bebe o leite todo.",
+          "emoji": "🥛"
+        },
+        {
+          "text": "Depois dorme no sofá.",
+          "emoji": "🛋️"
+        }
+      ],
+      "questions": [
+        {
+          "text": "De quem é o gato?",
+          "options": [
+            "Do tio.",
+            "Do Rui.",
+            "Da avó."
+          ],
+          "answer": 2
+        },
+        {
+          "text": "Onde dorme o gato?",
+          "options": [
+            "Na mesa.",
+            "No sofá.",
+            "Na rua."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "no-mercado",
+      "title": "No mercado",
+      "setting": "mercado",
+      "emoji": "🧺",
+      "level": 1,
+      "pages": [
+        {
+          "text": "O Tomás vai ao mercado.",
+          "emoji": "🧺"
+        },
+        {
+          "text": "A mãe compra peixe e uvas.",
+          "emoji": "🐟"
+        },
+        {
+          "text": "O Tomás leva o saco.",
+          "emoji": "🛍️"
+        },
+        {
+          "text": "No fim, ele come uma uva.",
+          "emoji": "🍇"
+        }
+      ],
+      "questions": [
+        {
+          "text": "O que compra a mãe?",
+          "options": [
+            "Peixe e uvas.",
+            "Bolo e pão.",
+            "Sopa e ovos."
+          ],
+          "answer": 0
+        },
+        {
+          "text": "Quem leva o saco?",
+          "options": [
+            "A avó.",
+            "O cão.",
+            "O Tomás."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "a-vaca-malhada",
+      "title": "A vaca Malhada",
+      "setting": "aldeia",
+      "emoji": "🐄",
+      "level": 1,
+      "pages": [
+        {
+          "text": "O avô Zé vive na aldeia.",
+          "emoji": "🏡"
+        },
+        {
+          "text": "Ele tem uma vaca, a Malhada.",
+          "emoji": "🐄"
+        },
+        {
+          "text": "A Inês dá erva à vaca.",
+          "emoji": "🌿"
+        },
+        {
+          "text": "A vaca diz: muuu!",
+          "emoji": "😊"
+        }
+      ],
+      "questions": [
+        {
+          "text": "Onde vive o avô Zé?",
+          "options": [
+            "Na cidade.",
+            "Na aldeia.",
+            "Na praia."
+          ],
+          "answer": 1
+        },
+        {
+          "text": "O que dá a Inês à vaca?",
+          "options": [
+            "Pão.",
+            "Leite.",
+            "Erva."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "o-eletrico-amarelo",
+      "title": "O elétrico amarelo",
+      "setting": "eletrico",
+      "emoji": "🚋",
+      "level": 2,
+      "pages": [
+        {
+          "text": "O Duarte e a avó Lurdes apanham o elétrico amarelo.",
+          "emoji": "🚋"
+        },
+        {
+          "text": "O elétrico sobe a rua devagar e faz tlim, tlim!",
+          "emoji": "🔔"
+        },
+        {
+          "text": "Numa janela, um gato vê o elétrico passar.",
+          "emoji": "🐱"
+        },
+        {
+          "text": "O Duarte diz adeus ao gato. A avó ri-se.",
+          "emoji": "👋"
+        },
+        {
+          "text": "No cimo da colina, veem o rio a brilhar.",
+          "emoji": "🌅"
+        }
+      ],
+      "questions": [
+        {
+          "text": "De que cor é o elétrico?",
+          "options": [
+            "Verde.",
+            "Amarelo.",
+            "Azul."
+          ],
+          "answer": 1
+        },
+        {
+          "text": "A quem diz adeus o Duarte?",
+          "options": [
+            "Ao gato.",
+            "Ao condutor.",
+            "Ao cão."
+          ],
+          "answer": 0
+        },
+        {
+          "text": "O que veem no cimo da colina?",
+          "options": [
+            "Uma ponte.",
+            "A escola.",
+            "O rio."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "a-festa-do-bairro",
+      "title": "A festa do bairro",
+      "setting": "santos-populares",
+      "emoji": "🎊",
+      "level": 2,
+      "pages": [
+        {
+          "text": "Hoje há festa no bairro. A rua tem arcos e balões.",
+          "emoji": "🎊"
+        },
+        {
+          "text": "A Inês leva um manjerico à avó.",
+          "emoji": "🪴"
+        },
+        {
+          "text": "O pai assa sardinhas e o fumo sobe no ar.",
+          "emoji": "🔥"
+        },
+        {
+          "text": "O cão Pinhão quer uma sardinha e abana a cauda.",
+          "emoji": "🐶"
+        },
+        {
+          "text": "À noite, todos dançam na rua até tarde.",
+          "emoji": "💃"
+        }
+      ],
+      "questions": [
+        {
+          "text": "O que leva a Inês à avó?",
+          "options": [
+            "Um balão.",
+            "Um bolo.",
+            "Um manjerico."
+          ],
+          "answer": 2
+        },
+        {
+          "text": "Quem assa as sardinhas?",
+          "options": [
+            "A avó.",
+            "O pai.",
+            "O Pinhão."
+          ],
+          "answer": 1
+        },
+        {
+          "text": "O que fazem todos à noite?",
+          "options": [
+            "Dançam.",
+            "Dormem.",
+            "Pintam."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "um-dia-de-chuva",
+      "title": "Um dia de chuva",
+      "setting": "casa",
+      "emoji": "🌧️",
+      "level": 2,
+      "pages": [
+        {
+          "text": "Hoje chove muito. O Tomás não pode ir ao parque.",
+          "emoji": "🌧️"
+        },
+        {
+          "text": "A mãe tem uma ideia: fazer uma tenda na sala.",
+          "emoji": "💡"
+        },
+        {
+          "text": "Com duas cadeiras e um lençol, a tenda fica pronta.",
+          "emoji": "⛺"
+        },
+        {
+          "text": "Lá dentro, o Tomás lê um livro à luz da lanterna.",
+          "emoji": "🔦"
+        },
+        {
+          "text": "A chuva cai lá fora, mas na tenda está quentinho.",
+          "emoji": "📖"
+        }
+      ],
+      "questions": [
+        {
+          "text": "Porque não vai o Tomás ao parque?",
+          "options": [
+            "Porque chove muito.",
+            "Porque está doente.",
+            "Porque é de noite."
+          ],
+          "answer": 0
+        },
+        {
+          "text": "Onde fazem a tenda?",
+          "options": [
+            "No quintal.",
+            "Na praia.",
+            "Na sala."
+          ],
+          "answer": 2
+        },
+        {
+          "text": "O que faz o Tomás dentro da tenda?",
+          "options": [
+            "Dorme.",
+            "Lê um livro.",
+            "Come sopa."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "a-horta-da-escola",
+      "title": "A horta da escola",
+      "setting": "escola",
+      "emoji": "🥕",
+      "level": 2,
+      "pages": [
+        {
+          "text": "A turma da Leonor tem uma horta na escola.",
+          "emoji": "🏫"
+        },
+        {
+          "text": "Cada menino põe uma semente na terra e rega-a.",
+          "emoji": "🌱"
+        },
+        {
+          "text": "Passam muitos dias. A Leonor espera e espera.",
+          "emoji": "⏳"
+        },
+        {
+          "text": "Um dia, ela puxa uma folha verde com força.",
+          "emoji": "🌿"
+        },
+        {
+          "text": "Sai uma cenoura enorme! A turma bate palmas.",
+          "emoji": "🥕"
+        }
+      ],
+      "questions": [
+        {
+          "text": "Onde fica a horta?",
+          "options": [
+            "Na aldeia.",
+            "Na escola.",
+            "Em casa da avó."
+          ],
+          "answer": 1
+        },
+        {
+          "text": "O que põe cada menino na terra?",
+          "options": [
+            "Uma semente.",
+            "Uma pedra.",
+            "Uma flor."
+          ],
+          "answer": 0
+        },
+        {
+          "text": "O que sai da terra?",
+          "options": [
+            "Uma batata.",
+            "Uma minhoca.",
+            "Uma cenoura."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "as-cerejas-da-aldeia",
+      "title": "As cerejas da aldeia",
+      "setting": "aldeia",
+      "emoji": "🍒",
+      "level": 3,
+      "pages": [
+        {
+          "text": "Nas férias, a Rita e o Duarte vão para a aldeia dos avós. A casa é de pedra e tem um quintal grande.",
+          "emoji": "🏡"
+        },
+        {
+          "text": "No quintal há uma cerejeira carregada de cerejas vermelhas. O avô Zé encosta a escada ao tronco.",
+          "emoji": "🌳"
+        },
+        {
+          "text": "A Rita sobe e enche um cesto. O Duarte fica cá em baixo e come mais cerejas do que apanha.",
+          "emoji": "🍒"
+        },
+        {
+          "text": "A avó Lurdes aparece à janela. «Quem é que tem a boca tão vermelha?», pergunta ela a rir.",
+          "emoji": "👵"
+        },
+        {
+          "text": "O Duarte tapa a boca com as mãos. Mas as mãos também estão vermelhas!",
+          "emoji": "🙊"
+        },
+        {
+          "text": "Ao lanche, a avó faz um bolo de cereja. Sentam-se todos à sombra da cerejeira, e o Duarte ainda come duas fatias.",
+          "emoji": "🍰"
+        }
+      ],
+      "questions": [
+        {
+          "text": "O que há no quintal dos avós?",
+          "options": [
+            "Uma laranjeira.",
+            "Uma cerejeira.",
+            "Um castanheiro."
+          ],
+          "answer": 1
+        },
+        {
+          "text": "Quem sobe e enche o cesto?",
+          "options": [
+            "A Rita.",
+            "O Duarte.",
+            "A avó Lurdes."
+          ],
+          "answer": 0
+        },
+        {
+          "text": "O que faz a avó ao lanche?",
+          "options": [
+            "Uma sopa.",
+            "Um sumo.",
+            "Um bolo de cereja."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "o-barco-do-tio-vasco",
+      "title": "O barco do tio Vasco",
+      "setting": "mar",
+      "emoji": "⛵",
+      "level": 3,
+      "pages": [
+        {
+          "text": "O tio Vasco é pescador e tem um barco azul chamado Gaivota. Hoje a Inês vai com ele ver o porto.",
+          "emoji": "⛵"
+        },
+        {
+          "text": "De manhã cedo, os barcos chegam do mar. Vêm cheios de sardinhas e carapaus a brilhar.",
+          "emoji": "🐟"
+        },
+        {
+          "text": "Uma gaivota atrevida pousa no barco. Num instante, rouba uma sardinha e foge a voar.",
+          "emoji": "🐦"
+        },
+        {
+          "text": "«Volta cá, sua gulosa!», grita o tio Vasco. A Inês ri-se tanto que quase deixa cair o chapéu.",
+          "emoji": "😂"
+        },
+        {
+          "text": "O tio ensina a Inês a dar um nó de marinheiro. À terceira tentativa, o nó fica perfeito.",
+          "emoji": "🪢"
+        },
+        {
+          "text": "Ao almoço comem peixe grelhado com batatas. A gaivota fica no telhado a olhar, à espera de mais uma sardinha.",
+          "emoji": "🍽️"
+        }
+      ],
+      "questions": [
+        {
+          "text": "Como se chama o barco do tio Vasco?",
+          "options": [
+            "Sardinha.",
+            "Estrela.",
+            "Gaivota."
+          ],
+          "answer": 2
+        },
+        {
+          "text": "O que rouba a gaivota?",
+          "options": [
+            "Uma sardinha.",
+            "Um chapéu.",
+            "Uma batata."
+          ],
+          "answer": 0
+        },
+        {
+          "text": "O que ensina o tio à Inês?",
+          "options": [
+            "A nadar.",
+            "A dar um nó de marinheiro.",
+            "A grelhar peixe."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "o-ninho-das-cegonhas",
+      "title": "O ninho das cegonhas",
+      "setting": "campo",
+      "emoji": "🪺",
+      "level": 3,
+      "pages": [
+        {
+          "text": "A caminho da quinta do avô, o Tomás vê um ninho enorme no cimo de um poste. É um ninho de cegonhas.",
+          "emoji": "🪺"
+        },
+        {
+          "text": "O avô encosta a carrinha à berma para ele ver melhor. Lá em cima estão duas cegonhas brancas, de bico vermelho.",
+          "emoji": "🚐"
+        },
+        {
+          "text": "De repente, aparece uma cabecinha no meio dos ramos. Depois outra, e mais outra. São três crias!",
+          "emoji": "🐣"
+        },
+        {
+          "text": "A mãe cegonha chega com comida no bico. As crias abrem logo o bico, todas ao mesmo tempo.",
+          "emoji": "🐥"
+        },
+        {
+          "text": "«Parecem o Tomás à hora do jantar», diz o avô. O Tomás faz uma careta e os dois riem-se.",
+          "emoji": "😜"
+        },
+        {
+          "text": "As cegonhas batem o bico: taca, taca, taca. O Tomás acena-lhes da janela e promete voltar no domingo.",
+          "emoji": "👋"
+        }
+      ],
+      "questions": [
+        {
+          "text": "Onde está o ninho das cegonhas?",
+          "options": [
+            "Numa árvore.",
+            "No cimo de um poste.",
+            "No telhado da escola."
+          ],
+          "answer": 1
+        },
+        {
+          "text": "Quantas crias há no ninho?",
+          "options": [
+            "Três.",
+            "Duas.",
+            "Cinco."
+          ],
+          "answer": 0
+        },
+        {
+          "text": "O que traz a mãe cegonha no bico?",
+          "options": [
+            "Um ramo.",
+            "Uma flor.",
+            "Comida."
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "o-magusto-da-escola",
+      "title": "O magusto da escola",
+      "setting": "escola",
+      "emoji": "🌰",
+      "level": 3,
+      "pages": [
+        {
+          "text": "Em novembro, no dia de São Martinho, a escola do Rui faz um magusto. Cada menino leva um saquinho de castanhas.",
+          "emoji": "🌰"
+        },
+        {
+          "text": "No recreio, o senhor António acende a fogueira. As castanhas estalam no lume: pum, pum!",
+          "emoji": "🔥"
+        },
+        {
+          "text": "A professora dá um cartucho de papel a cada um. As castanhas estão tão quentes que o Rui as passa de uma mão para a outra.",
+          "emoji": "🤲"
+        },
+        {
+          "text": "Depois vem a parte mais divertida. Com as cinzas frias, os amigos pintam bigodes pretos uns aos outros.",
+          "emoji": "🥸"
+        },
+        {
+          "text": "A Marta fica com um bigode enorme. Até a professora fica com o nariz todo preto!",
+          "emoji": "😄"
+        },
+        {
+          "text": "Ao fim da tarde, o Rui chega a casa de bigode e a cheirar a fumo. «Foi o melhor dia de escola!», diz ele à mãe.",
+          "emoji": "🏠"
+        }
+      ],
+      "questions": [
+        {
+          "text": "O que leva cada menino para o magusto?",
+          "options": [
+            "Castanhas.",
+            "Laranjas.",
+            "Bolachas."
+          ],
+          "answer": 0
+        },
+        {
+          "text": "Quem acende a fogueira?",
+          "options": [
+            "A professora.",
+            "O Rui.",
+            "O senhor António."
+          ],
+          "answer": 2
+        },
+        {
+          "text": "Com que pintam os bigodes?",
+          "options": [
+            "Com tinta.",
+            "Com as cinzas frias.",
+            "Com lápis."
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ]
+}

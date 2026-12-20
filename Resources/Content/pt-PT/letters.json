@@ -1,0 +1,179 @@
+{
+  "letters": [
+    {
+      "letter": "a",
+      "name": "á",
+      "example": "abelha"
+    },
+    {
+      "letter": "b",
+      "name": "bê",
+      "example": "bola"
+    },
+    {
+      "letter": "c",
+      "name": "cê",
+      "example": "casa"
+    },
+    {
+      "letter": "d",
+      "name": "dê",
+      "example": "dado"
+    },
+    {
+      "letter": "e",
+      "name": "é",
+      "example": "elefante"
+    },
+    {
+      "letter": "f",
+      "name": "efe",
+      "example": "faca"
+    },
+    {
+      "letter": "g",
+      "name": "gê",
+      "example": "gato"
+    },
+    {
+      "letter": "h",
+      "name": "agá",
+      "example": "hipopotamo"
+    },
+    {
+      "letter": "i",
+      "name": "i",
+      "example": "ilha"
+    },
+    {
+      "letter": "j",
+      "name": "jota",
+      "example": "janela"
+    },
+    {
+      "letter": "k",
+      "name": "capa",
+      "example": "kiwi"
+    },
+    {
+      "letter": "l",
+      "name": "ele",
+      "example": "lua"
+    },
+    {
+      "letter": "m",
+      "name": "eme",
+      "example": "mala"
+    },
+    {
+      "letter": "n",
+      "name": "ene",
+      "example": "navio"
+    },
+    {
+      "letter": "o",
+      "name": "ó",
+      "example": "ovo"
+    },
+    {
+      "letter": "p",
+      "name": "pê",
+      "example": "pato"
+    },
+    {
+      "letter": "q",
+      "name": "quê",
+      "example": "queijo"
+    },
+    {
+      "letter": "r",
+      "name": "erre",
+      "example": "rato"
+    },
+    {
+      "letter": "s",
+      "name": "esse",
+      "example": "sapo"
+    },
+    {
+      "letter": "t",
+      "name": "tê",
+      "example": "tomate"
+    },
+    {
+      "letter": "u",
+      "name": "u",
+      "example": "uva"
+    },
+    {
+      "letter": "v",
+      "name": "vê",
+      "example": "vaca"
+    },
+    {
+      "letter": "w",
+      "name": "dâblio"
+    },
+    {
+      "letter": "x",
+      "name": "xis",
+      "example": "xadrez"
+    },
+    {
+      "letter": "y",
+      "name": "ípsilon"
+    },
+    {
+      "letter": "z",
+      "name": "zê",
+      "example": "zebra"
+    }
+  ],
+  "confusables": [
+    [
+      "b",
+      "d",
+      "p",
+      "q"
+    ],
+    [
+      "m",
+      "n"
+    ],
+    [
+      "u",
+      "n"
+    ],
+    [
+      "f",
+      "t"
+    ],
+    [
+      "i",
+      "l",
+      "j"
+    ],
+    [
+      "v",
+      "w",
+      "u"
+    ],
+    [
+      "c",
+      "e",
+      "o"
+    ],
+    [
+      "g",
+      "q"
+    ],
+    [
+      "s",
+      "z"
+    ],
+    [
+      "h",
+      "n"
+    ]
+  ]
+}

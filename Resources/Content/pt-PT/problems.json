@@ -1,0 +1,292 @@
+{
+  "problems": [
+    {
+      "id": "p001",
+      "text": "A Inês tem 3 maçãs. O avô dá-lhe mais 2. Quantas maçãs tem agora a Inês?",
+      "answer": 5,
+      "operation": "add",
+      "level": 1,
+      "emoji": "🍎"
+    },
+    {
+      "id": "p002",
+      "text": "O Rui tem 5 berlindes. Perde 2 no recreio. Com quantos berlindes fica o Rui?",
+      "answer": 3,
+      "operation": "sub",
+      "level": 1,
+      "emoji": "🔵"
+    },
+    {
+      "id": "p003",
+      "text": "No lago nadam 4 patos. Chegam mais 3. Quantos patos há agora no lago?",
+      "answer": 7,
+      "operation": "add",
+      "level": 1,
+      "emoji": "🦆"
+    },
+    {
+      "id": "p004",
+      "text": "A avó fez 6 bolachas. O Tomás comeu 1. Quantas bolachas sobram?",
+      "answer": 5,
+      "operation": "sub",
+      "level": 1,
+      "emoji": "🍪"
+    },
+    {
+      "id": "p005",
+      "text": "A Rita tem 2 lápis azuis e 2 lápis vermelhos. Quantos lápis tem ao todo?",
+      "answer": 4,
+      "operation": "add",
+      "level": 1,
+      "emoji": "✏️"
+    },
+    {
+      "id": "p006",
+      "text": "Na árvore estão 8 pássaros. Voam 3. Quantos pássaros ficam na árvore?",
+      "answer": 5,
+      "operation": "sub",
+      "level": 1,
+      "emoji": "🐦"
+    },
+    {
+      "id": "p007",
+      "text": "O Duarte tem 4 cromos. O primo dá-lhe mais 4. Quantos cromos tem agora o Duarte?",
+      "answer": 8,
+      "operation": "add",
+      "level": 1,
+      "emoji": "🃏"
+    },
+    {
+      "id": "p008",
+      "text": "Num prato há 7 rebuçados. A Marta come 2. Quantos rebuçados ficam no prato?",
+      "answer": 5,
+      "operation": "sub",
+      "level": 1,
+      "emoji": "🍬"
+    },
+    {
+      "id": "p009",
+      "text": "A Leonor apanhou 6 conchas de manhã e 3 à tarde. Quantas conchas apanhou ao todo?",
+      "answer": 9,
+      "operation": "add",
+      "level": 1,
+      "emoji": "🐚"
+    },
+    {
+      "id": "p010",
+      "text": "No autocarro vão 9 pessoas. Saem 4 na paragem. Quantas pessoas ficam no autocarro?",
+      "answer": 5,
+      "operation": "sub",
+      "level": 1,
+      "emoji": "🚌"
+    },
+    {
+      "id": "p011",
+      "text": "O pai comprou 5 laranjas e 5 peras. Quantas peças de fruta comprou?",
+      "answer": 10,
+      "operation": "add",
+      "level": 1,
+      "emoji": "🍊"
+    },
+    {
+      "id": "p012",
+      "text": "Há 10 balões na festa. Rebentam 3. Quantos balões sobram?",
+      "answer": 7,
+      "operation": "sub",
+      "level": 1,
+      "emoji": "🎈"
+    },
+    {
+      "id": "p013",
+      "text": "A Inês tem 8 cromos. Ganha mais 7 no recreio. Quantos cromos tem agora?",
+      "answer": 15,
+      "operation": "add",
+      "level": 2,
+      "emoji": "🃏"
+    },
+    {
+      "id": "p014",
+      "text": "No autocarro vão 12 passageiros. Na paragem entram mais 6. Quantos passageiros vão agora no autocarro?",
+      "answer": 18,
+      "operation": "add",
+      "level": 2,
+      "emoji": "🚌"
+    },
+    {
+      "id": "p015",
+      "text": "O avô Zé assou 15 sardinhas. A família comeu 9. Quantas sardinhas sobraram?",
+      "answer": 6,
+      "operation": "sub",
+      "level": 2,
+      "emoji": "🐟"
+    },
+    {
+      "id": "p016",
+      "text": "A pastelaria tinha 20 pastéis de nata. Vendeu 8 de manhã. Quantos pastéis de nata ficaram?",
+      "answer": 12,
+      "operation": "sub",
+      "level": 2,
+      "emoji": "🍮"
+    },
+    {
+      "id": "p017",
+      "text": "O Tomás tem 9 berlindes e o Vasco tem 9 berlindes. Quantos berlindes têm os dois juntos?",
+      "answer": 18,
+      "operation": "add",
+      "level": 2,
+      "emoji": "🔵"
+    },
+    {
+      "id": "p018",
+      "text": "Na turma há 11 meninas e 8 meninos. Quantos alunos há na turma?",
+      "answer": 19,
+      "operation": "add",
+      "level": 2,
+      "emoji": "🏫"
+    },
+    {
+      "id": "p019",
+      "text": "A Leonor tinha 14 rebuçados. Deu 5 à irmã. Com quantos rebuçados ficou?",
+      "answer": 9,
+      "operation": "sub",
+      "level": 2,
+      "emoji": "🍬"
+    },
+    {
+      "id": "p020",
+      "text": "Um caderno custa 3 euros e um estojo custa 6 euros. Quantos euros custam os dois juntos?",
+      "answer": 9,
+      "operation": "add",
+      "level": 2,
+      "emoji": "💶"
+    },
+    {
+      "id": "p021",
+      "text": "O Duarte tinha 20 euros no mealheiro. Gastou 7 euros num livro. Com quantos euros ficou?",
+      "answer": 13,
+      "operation": "sub",
+      "level": 2,
+      "emoji": "🪙"
+    },
+    {
+      "id": "p022",
+      "text": "A avó Lurdes apanhou 13 laranjas. Usou 4 para fazer sumo. Quantas laranjas sobraram?",
+      "answer": 9,
+      "operation": "sub",
+      "level": 2,
+      "emoji": "🍊"
+    },
+    {
+      "id": "p023",
+      "text": "No galinheiro há 7 galinhas castanhas e 6 galinhas brancas. Quantas galinhas há ao todo?",
+      "answer": 13,
+      "operation": "add",
+      "level": 2,
+      "emoji": "🐔"
+    },
+    {
+      "id": "p024",
+      "text": "No elétrico vão 17 pessoas. Saem 8 na paragem seguinte. Quantas pessoas ficam no elétrico?",
+      "answer": 9,
+      "operation": "sub",
+      "level": 2,
+      "emoji": "🚋"
+    },
+    {
+      "id": "p025",
+      "text": "A Marta tem 30 cromos e a Rita tem 40 cromos. Quantos cromos têm as duas juntas?",
+      "answer": 70,
+      "operation": "add",
+      "level": 3,
+      "emoji": "🃏"
+    },
+    {
+      "id": "p026",
+      "text": "A biblioteca da escola tem 50 livros novos. A turma do Rui levou 20 para a sala. Quantos livros novos ficaram na biblioteca?",
+      "answer": 30,
+      "operation": "sub",
+      "level": 3,
+      "emoji": "📚"
+    },
+    {
+      "id": "p027",
+      "text": "Um rebuçado custa 20 cêntimos e uma pastilha custa 30 cêntimos. Quantos cêntimos custam os dois juntos?",
+      "answer": 50,
+      "operation": "add",
+      "level": 3,
+      "emoji": "🍬"
+    },
+    {
+      "id": "p028",
+      "text": "O Vasco tinha 100 cêntimos. Comprou um bolo por 60 cêntimos. Quantos cêntimos lhe sobraram?",
+      "answer": 40,
+      "operation": "sub",
+      "level": 3,
+      "emoji": "🪙"
+    },
+    {
+      "id": "p029",
+      "text": "No comboio vão 45 passageiros. Na estação entram mais 10. Quantos passageiros vão agora no comboio?",
+      "answer": 55,
+      "operation": "add",
+      "level": 3,
+      "emoji": "🚂"
+    },
+    {
+      "id": "p030",
+      "text": "O pescador apanhou 80 sardinhas. Vendeu 50 no mercado. Quantas sardinhas lhe sobraram?",
+      "answer": 30,
+      "operation": "sub",
+      "level": 3,
+      "emoji": "🐟"
+    },
+    {
+      "id": "p031",
+      "text": "A Inês tem 3 sacos. Cada saco tem 5 berlindes. Quantos berlindes tem a Inês ao todo?",
+      "answer": 15,
+      "operation": "mul",
+      "level": 3,
+      "emoji": "🔵"
+    },
+    {
+      "id": "p032",
+      "text": "Há 4 mesas na sala. Em cada mesa sentam-se 2 meninos. Quantos meninos estão sentados?",
+      "answer": 8,
+      "operation": "mul",
+      "level": 3,
+      "emoji": "🪑"
+    },
+    {
+      "id": "p033",
+      "text": "A avó comprou 2 caixas de pastéis de nata. Cada caixa tem 6 pastéis. Quantos pastéis comprou a avó?",
+      "answer": 12,
+      "operation": "mul",
+      "level": 3,
+      "emoji": "🍮"
+    },
+    {
+      "id": "p034",
+      "text": "Um cromo custa 10 cêntimos. O Tomás compra 7 cromos. Quantos cêntimos paga o Tomás?",
+      "answer": 70,
+      "operation": "mul",
+      "level": 3,
+      "emoji": "🃏"
+    },
+    {
+      "id": "p035",
+      "text": "Um carro tem 4 rodas. Quantas rodas têm 5 carros?",
+      "answer": 20,
+      "operation": "mul",
+      "level": 3,
+      "emoji": "🚗"
+    },
+    {
+      "id": "p036",
+      "text": "Na horta há 3 filas de couves. Cada fila tem 8 couves. Quantas couves há na horta?",
+      "answer": 24,
+      "operation": "mul",
+      "level": 3,
+      "emoji": "🥬"
+    }
+  ]
+}

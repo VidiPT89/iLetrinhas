@@ -1,0 +1,217 @@
+{
+  "countables": [
+    "🍎",
+    "⭐",
+    "🐟",
+    "🌸",
+    "🍊",
+    "🐞",
+    "🎈",
+    "🍓",
+    "🐥",
+    "🍪",
+    "🌰",
+    "🐚"
+  ],
+  "shapes": [
+    {
+      "id": "circulo",
+      "name": "círculo",
+      "article": "o",
+      "sides": 0
+    },
+    {
+      "id": "triangulo",
+      "name": "triângulo",
+      "article": "o",
+      "sides": 3
+    },
+    {
+      "id": "quadrado",
+      "name": "quadrado",
+      "article": "o",
+      "sides": 4
+    },
+    {
+      "id": "retangulo",
+      "name": "retângulo",
+      "article": "o",
+      "sides": 4
+    },
+    {
+      "id": "pentagono",
+      "name": "pentágono",
+      "article": "o",
+      "sides": 5
+    },
+    {
+      "id": "hexagono",
+      "name": "hexágono",
+      "article": "o",
+      "sides": 6
+    }
+  ],
+  "patternRules": [
+    "AB",
+    "AAB",
+    "ABB",
+    "ABC",
+    "AABB",
+    "ABCB"
+  ],
+  "patternSymbols": [
+    [
+      "🔴",
+      "🔵",
+      "🟡"
+    ],
+    [
+      "🍎",
+      "🍌",
+      "🍇"
+    ],
+    [
+      "⭐",
+      "🌙",
+      "☀️"
+    ],
+    [
+      "🐟",
+      "🐙",
+      "🦀"
+    ],
+    [
+      "🟩",
+      "🟧",
+      "🟪"
+    ],
+    [
+      "🌷",
+      "🌻",
+      "🍀"
+    ]
+  ],
+  "patternSteps": [
+    2,
+    5,
+    10,
+    3
+  ],
+  "coins": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    50,
+    100,
+    200
+  ],
+  "notes": [
+    500,
+    1000,
+    2000
+  ],
+  "prices": [
+    {
+      "emoji": "🍬",
+      "name": "rebuçado",
+      "cents": 5
+    },
+    {
+      "emoji": "🍭",
+      "name": "chupa-chupa",
+      "cents": 20
+    },
+    {
+      "emoji": "🍪",
+      "name": "bolacha",
+      "cents": 30
+    },
+    {
+      "emoji": "🍎",
+      "name": "maçã",
+      "cents": 50
+    },
+    {
+      "emoji": "🥖",
+      "name": "pão",
+      "cents": 60
+    },
+    {
+      "emoji": "🥛",
+      "name": "leite",
+      "cents": 80
+    },
+    {
+      "emoji": "🍦",
+      "name": "gelado",
+      "cents": 150
+    },
+    {
+      "emoji": "🧃",
+      "name": "sumo",
+      "cents": 120
+    },
+    {
+      "emoji": "🎈",
+      "name": "balão",
+      "cents": 100
+    },
+    {
+      "emoji": "📒",
+      "name": "caderno",
+      "cents": 250
+    },
+    {
+      "emoji": "⚽",
+      "name": "bola",
+      "cents": 500
+    },
+    {
+      "emoji": "📚",
+      "name": "livro",
+      "cents": 700
+    },
+    {
+      "emoji": "🧸",
+      "name": "peluche",
+      "cents": 1000
+    },
+    {
+      "emoji": "🖍️",
+      "name": "lápis de cera",
+      "cents": 350
+    },
+    {
+      "emoji": "🥐",
+      "name": "croissant",
+      "cents": 200
+    },
+    {
+      "emoji": "🍌",
+      "name": "banana",
+      "cents": 15
+    },
+    {
+      "emoji": "🥕",
+      "name": "cenoura",
+      "cents": 10
+    },
+    {
+      "emoji": "🍇",
+      "name": "uvas",
+      "cents": 300
+    },
+    {
+      "emoji": "🧀",
+      "name": "queijo",
+      "cents": 70
+    },
+    {
+      "emoji": "🍊",
+      "name": "laranja",
+      "cents": 7
+    }
+  ]
+}
