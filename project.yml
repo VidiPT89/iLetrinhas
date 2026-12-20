@@ -1,0 +1,121 @@
+name: iLetrinhas
+options:
+  bundleIdPrefix: dev.ividi
+  deploymentTarget:
+    iOS: "18.0"
+  createIntermediateGroups: true
+  developmentLanguage: en
+packages:
+  iLetrinhasCore:
+    path: .
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+    DEVELOPMENT_TEAM: S769436W24
+    MARKETING_VERSION: 1.0.0
+    CURRENT_PROJECT_VERSION: 1
+targets:
+  iLetrinhas:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources/App
+      - path: Sources/Design
+      - path: Sources/Audio
+      - path: Sources/Localization
+      - path: Sources/Features
+      - path: Resources/Assets.xcassets
+      - path: Resources/Localizable.xcstrings
+      - path: Resources/PrivacyInfo.xcprivacy
+      - path: Resources/Fonts
+      - path: Resources/Content
+        type: folder
+      - path: Resources/Audio
+        type: folder
+    dependencies:
+      - package: iLetrinhasCore
+        product: LearningCore
+      - package: iLetrinhasCore
+        product: ContentKit
+    info:
+      path: Sources/App/Info.plist
+      properties:
+        CFBundleDisplayName: iLetrinhas
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        CFBundleDevelopmentRegion: en
+        CFBundleLocalizations: [en, pt-PT]
+        LSApplicationCategoryType: public.app-category.education
+        ITSAppUsesNonExemptEncryption: false
+        UIAppFonts:
+          - Andika-Regular.ttf
+          - Andika-Bold.ttf
+          - OpenDyslexic-Regular.otf
+          - OpenDyslexic-Bold.otf
+        UILaunchScreen:
+          UIColorName: LaunchBackground
+        UIRequiresFullScreen: false
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+    entitlements:
+      path: Sources/App/iLetrinhas.entitlements
+      properties:
+        com.apple.developer.ubiquity-kvstore-identifier: $(TeamIdentifierPrefix)$(CFBundleIdentifier)
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.ividi.iletrinhas
+        PRODUCT_NAME: iLetrinhas
+        TARGETED_DEVICE_FAMILY: "1,2"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        CODE_SIGN_STYLE: Automatic
+        ENABLE_PREVIEWS: YES
+        SWIFT_DEFAULT_ACTOR_ISOLATION: MainActor
+        SWIFT_EMIT_LOC_STRINGS: NO
+  iLetrinhasTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: Tests/AppTests
+    dependencies:
+      - target: iLetrinhas
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.ividi.iletrinhas.tests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_HOST: $(BUILT_PRODUCTS_DIR)/iLetrinhas.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/iLetrinhas
+        BUNDLE_LOADER: $(TEST_HOST)
+        SWIFT_DEFAULT_ACTOR_ISOLATION: MainActor
+  iLetrinhasUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: Tests/UITests
+    dependencies:
+      - target: iLetrinhas
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.ividi.iletrinhas.uitests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: iLetrinhas
+schemes:
+  iLetrinhas:
+    build:
+      targets:
+        iLetrinhas: all
+        iLetrinhasTests: [test]
+        iLetrinhasUITests: [test]
+    test:
+      targets:
+        - iLetrinhasTests
+        - iLetrinhasUITests
